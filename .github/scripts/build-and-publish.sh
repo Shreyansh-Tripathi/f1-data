@@ -34,6 +34,17 @@ publish() {
   echo "published $commit"
 }
 
+# The owner's Mac pushes transcripts/ to main while a polling run is going: each later poll takes the latest
+# store, so new transcripts publish with the next poll (the code stays as checked out). A failed refresh keeps
+# the store the run has.
+refresh_transcripts() {
+  if git fetch --quiet --depth=1 origin "$GITHUB_REF_NAME" && git checkout FETCH_HEAD -- transcripts/; then
+    echo "transcripts/ refreshed from origin/$GITHUB_REF_NAME"
+  else
+    echo "::warning::could not refresh transcripts/; building with the checked-out store"
+  fi
+}
+
 dispatch_successor() {
   echo "poll budget used after $poll polls and polling should continue: dispatching the next run"
   if GH_TOKEN="$GITHUB_TOKEN" gh workflow run build.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" \
@@ -50,6 +61,7 @@ while :; do
   before=$(manifest_hash)
   if [ "$POLL" = true ]; then
     echo "::group::poll $poll at $(date -u +%H:%M:%SZ)"
+    [ "$poll" -gt 1 ] && refresh_transcripts
     uv run f1data build "${args[@]}" --ttl-minutes "$POLL_TTL_MINUTES"
   else
     uv run f1data build "${args[@]}"
