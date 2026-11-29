@@ -1,5 +1,2620 @@
 {
  "clips": {
+  "https://livetiming.formula1.com/static/2026/2026-03-08_Australian_Grand_Prix/2026-03-06_Practice_2/TeamRadio/ALO_14_20260306_155235.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:55:18.810340Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-03-08_Australian_Grand_Prix/2026-03-07_Practice_3/TeamRadio/RUS_63_20260307_124200.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:55:17.087339Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/ALO_14_20260523_162124.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:03.756072Z",
+   "transcript": "Wow, the Cadillac is the last woman. Yeah, Coppi Perez, he's starting a lap. Yeah, in the line, mate."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/ANT_12_20260523_170545.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:33.003125Z",
+   "transcript": "okay gimme so that's p2 make so it's just again same as yesterday so 68 milliseconds did he go for two laps he ended up doing a fast slow fast"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/BEA_87_20260523_164500.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:19.283712Z",
+   "transcript": "Second, you try and push this thing. It's not liking it. Yeah, we can see that already. I appreciate that. I'm looking in front of every corner."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/COL_43_20260523_164424.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:16.743057Z",
+   "transcript": "It's rolling. Yes. Almost. Good job."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/GAS_10_20260523_162550.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:07.144219Z",
+   "transcript": "I think the only thing we can do to improve on the process here, mate, is changing the strap through before 10.13, just before braking, as late as you can push it. It's very easy for me to say, but that small tweak does help us. Probably in the department also, so let me know if I can. Yeah, I know it's tricky, mate, but what I'd say so far is doing a great job."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/HUL_27_20260523_164546.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:21.365181Z",
+   "transcript": "the 11th for us it seems like that's our spot this b11 sick of it"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/LAW_30_20260523_164326.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:14.771607Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/LEC_16_20260523_164217.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:12.635516Z",
+   "transcript": "And we are through. So you are P8. I'm completely on the face, completely on the face. P3 is either in the world or I'm P8. We just need to make sure Disney clean out. I don't care about whatever else, just clean out. That's all that matters. Understood, Charles."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/LEC_16_20260523_170859.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:42.974195Z",
+   "transcript": "So we finished. Yeah, we've seen it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/LIN_41_20260523_170951.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:44.848018Z",
+   "transcript": "Thank you everyone."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/NOR_1_20260523_170634.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:35.516174Z",
+   "transcript": "Yeah, oh good the love wasn't amazing but I had all the dirt from Hamilton and then they slipstream so Here's what it is"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/PIA_81_20260523_160200.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:01.527905Z",
+   "transcript": "Use boost out of turn 4, 7 and 9. Use boost."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/PIA_81_20260523_170718.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:38.202128Z",
+   "transcript": "I was going to P4 again, P4. Good job mate. There was only two tests to hold this time. Yeah, it's a sector alright instead of a struggle, but we're getting there."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/RUS_63_20260523_165246.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:23.196552Z",
+   "transcript": "Nothing on the rear"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/RUS_63_20260523_170130.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:27.828179Z",
+   "transcript": "Nice work, nice work. Yes! Well done, mate. Keep me posted. Is that good enough? That is good enough. Well done. Oh, we made that a bit tricky."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/RUS_63_20260523_170207.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:30.036053Z",
+   "transcript": "It's the most exhilarating feeling in the world when it comes last minute out of nowhere. Good job."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/VER_3_20260523_163321.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:09.552038Z",
+   "transcript": "I can't get my front tires in the window, it's really, really loud. Like, yesterday the allen was driving on ice. Probably not."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/VER_3_20260523_165322.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:25.268465Z",
+   "transcript": "What's going on with this straight line speed though, cause it's bleedly"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Qualifying/TeamRadio/VER_3_20260523_170827.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:40.952057Z",
+   "transcript": "Sorry Max, we know it's a frustrating one, but we'll have a lot to answer it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/ANT_12_20260523_121028.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:54.786314Z",
+   "transcript": "That was very naughty."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/ANT_12_20260523_121125.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:58.763728Z",
+   "transcript": "Let's just keep it cool."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/ANT_12_20260523_121159.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:55:01.106683Z",
+   "transcript": "Let's just get his back on the control, Gibby. Focus on Norris. Focus on the driving. Yeah, I don't care. You could be out."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/ANT_12_20260523_121237.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:55:03.214875Z",
+   "transcript": "Can you concentrate on the driving please and not on the radioboning?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/ANT_12_20260523_121416.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:55:05.268216Z",
+   "transcript": "We're not seeing anything on aero so it looks to be behaving just vibration."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/ANT_12_20260523_123347.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:55:12.064479Z",
+   "transcript": "Kimi, let's check the flag. Yeah, if we need to race like this, then good enough. Kimi, now is the first time to talk about this. We talk about this internally and not on the radio, Kim."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/HAD_6_20260523_120904.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:52.889320Z",
+   "transcript": "Ah, engine problem. Oh. Okay, we're about to get big."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/NOR_1_20260523_113742.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:50.804229Z",
+   "transcript": "Lando, if he can fit them in, there'll be two burnouts before launch. He'll need a static fight coming fine."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/PIA_81_20260523_112143.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:46.615702Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/RUS_63_20260523_112210.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:48.517961Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/RUS_63_20260523_122435.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:55:07.293052Z",
+   "transcript": "I don't know what to do, it's just a bit of road."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/RUS_63_20260523_123318.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:55:09.359140Z",
+   "transcript": "Nice work mate, good job. Yeah, good job."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-23_Sprint/TeamRadio/VER_3_20260523_121056.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:54:56.812484Z",
+   "transcript": "I cannot serve it up. My rear end is hovering like crazy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/ANT_12_20260524_164112.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:21.338757Z",
+   "transcript": "Why, mate? He pushed me off. And I was ahead. Like, what's the point?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/ANT_12_20260524_170305.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:31.680455Z",
+   "transcript": "What is this going to do it, Van?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/ANT_12_20260524_173905.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:44.993569Z",
+   "transcript": "Nice work Kimi. It's been a very eventful day but well done. Yeah thank you everyone. Not the way I wanted to win. It was going to be a good fight with George but yeah we'll take it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/BOR_5_20260524_112124.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:51.086913Z",
+   "transcript": "Excellent. So good. Set the pressure up. Really good pace. Well done. Thank you."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/COL_43_20260524_174314.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:53.786969Z",
+   "transcript": "Vamos, buddy. E6. I'll check the heart rate after the race. Fantastic job this weekend. Really, really good driving."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/COL_43_20260524_174426.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:59.469633Z",
+   "transcript": "I've got the boss on my shoulder here. He's a very happy man. So that is P6. That's your best ever result in F1. Another week, another best."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/GAS_10_20260524_160246.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:03.327017Z",
+   "transcript": "The drivers aren't into tyres, they're complaining already, so, drop the ride on him."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/HAD_6_20260524_121726.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:53.801756Z",
+   "transcript": "You think it's worthy already to go to the shop? How do you feel the tires? They are still alive so maybe wait a little bit and for the moment they're okay. The only thing can be rear overheating a little bit."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/HAM_44_20260524_162056.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:17.130517Z",
+   "transcript": "I got no power, man. Come on, guys."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/HAM_44_20260524_170614.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:33.854613Z",
+   "transcript": "You have same pace as Antonelli, P1 to 10, faster than much in front."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/HAM_44_20260524_171312.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:37.905891Z",
+   "transcript": "We can do this guys, push it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/HAM_44_20260524_172525.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:42.239008Z",
+   "transcript": "3-4 carbine"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/HAM_44_20260524_173930.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:48.445998Z",
+   "transcript": "And well done. Pichu, that was a great fight. Good job, good G. That was tough, guys. Make a job this weekend. Definitely the result we deserve. Thank you so much to everyone back at the factory. Gracias, Tutti. Let's keep pushing. This is a good step. Let's keep working to try and close that gap. Thank you, Luis."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/LAW_30_20260524_174356.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:56.825076Z",
+   "transcript": "Well done guys. I really feel I can put place in that race. I think we best get there at the start. Especially when it's even on the last set. Yeah, probably out of balance a bit and we will show you some things when you come back. Copy that. By the way, really good job."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/LEC_16_20260524_130022.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:56.564357Z",
+   "transcript": "Can you please tell me what the plan is, like what are we trying to do? We're trying to wait for rain, mate, so to keep the track positioned and if it rains, everyone has to stop, so we keep the track positioned, you know?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/LEC_16_20260524_165510.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:25.827501Z",
+   "transcript": "Okay, that was the idiot's cheap one."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/LEC_16_20260524_171412.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:40.281577Z",
+   "transcript": "Blue is now picking up the pace, 15.0. Let's take a silver last lap, get something a last lap. And anything absolutely critical."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/LIN_41_20260524_160334.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:07.339460Z",
+   "transcript": "It's not going in good."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/NOR_1_20260524_124627.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:43.720834Z",
+   "transcript": "That's all the way, Min. That's all the way. You now need to keep it cool. Reset."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/NOR_1_20260524_124935.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:46.705598Z",
+   "transcript": "There's no reason to go back anymore. I have a very big reason. If you get a penalty for Monaco, I'm going to win. OK, so I want you to be back on track even if you are two or three laps down and we go as low. I don't care. I want the penalty today."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/NOR_1_20260524_160301.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:05.417369Z",
+   "transcript": "Any comments on conditions, Brando? Yeah, I don't know. We'll see."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/NOR_1_20260524_161435.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:15.088939Z",
+   "transcript": "Although we could be going very long here."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/NOR_1_20260524_162952.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:19.102718Z",
+   "transcript": "We need to box this lap, it's a reliability problem."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/NOR_1_20260524_170139.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:27.865441Z",
+   "transcript": "Something's broken about a gearbox or something."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/NOR_1_20260524_170226.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:29.827155Z",
+   "transcript": "Sorry mate How do I do? All good?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/PER_11_20260524_170619.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:35.926302Z",
+   "transcript": "I don't know what's up in the cabin."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/PIA_81_20260524_152723.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:01.219855Z",
+   "transcript": "Are you happy on these tires or do you want to enter? Honestly I have no idea, it's really tough honestly but I'm surprised the enter isn't working."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/PIA_81_20260524_160438.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:10.161321Z",
+   "transcript": "It feels like the rain stopped quite a lot now. What are we looking to do? Oscar, forecast. The rain should ease from here. Everyone's going to have very cold tires. Yeah, but I think now, I think it is time for slicks. Should we just box?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/PIA_81_20260524_160758.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:13.175185Z",
+   "transcript": "So Oscar our tires have dropped quite a lot and one of them must have very cold tires by this time. Yeah, but if we if we sit down we will have cold tires, we will have warm tires. So, I don't know it's I mean it's it's a mistake now."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/RUS_63_20260523_160721.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:48.741716Z",
+   "transcript": "The ride has felt quite a bit worse today than yesterday."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/RUS_63_20260524_164224.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:23.844483Z",
+   "transcript": "Maybe he'll give you the position. Convenience just before the freeze. I think that was just when it was given to him. So head down, short, not a lap to go."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/VER_3_20260524_152145.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:58.721683Z",
+   "transcript": "I did the slip switch. Got a bit of a box switch to slip, Skipper. Yeah."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-05-24_Canadian_Grand_Prix/2026-05-24_Race/TeamRadio/VER_3_20260524_174019.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:53:51.269624Z",
+   "transcript": "Good job, Max. A bit of a fight out there today, I think. Well done. Yeah. It's just a shame we didn't have the tyre attack for the final scene. It's really difficult with the... Good job. That's the first road in."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/ALO_14_20260606_123351.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:06.354020Z",
+   "transcript": "Fernando, tailwind into turn 10, similar to yesterday."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/ANT_12_20260606_125244.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:13.063332Z",
+   "transcript": "Where did I lose the turtle? It's a bit to exit Turn 1, you could take less curb and exit Turn 12."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/ANT_12_20260606_125832.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:19.502546Z",
+   "transcript": "Ah it's needed man, completely in the way! Yeah, copied, saw that!"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/ANT_12_20260606_125938.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:21.544694Z",
+   "transcript": "That was going to be quite a good one, huh? Yep."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/BEA_87_20260606_131843.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:32.986797Z",
+   "transcript": "Sorry, guys. It's still f**king bad to me. Are you okay? Yeah. Oh my god, guys. I'm so sorry. I'm so sorry. Yeah, we'll get it fixed for quality only. As long as you're okay."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/BOR_5_20260606_113657.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:56.375789Z",
+   "transcript": "I think it's fine. Now is a good chance to get the feeling proper of the car. Come on. Leave me alone."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/BOT_77_20260606_123533.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:08.731101Z",
+   "transcript": "There's a lot of smoke and the front brake is burning. Front right, it's getting worse. I'm just trying not to use the brakes."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/GAS_10_20260606_121852.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:04.366887Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/HAD_6_20260606_131339.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:28.300473Z",
+   "transcript": "Yeah, it's still a bit of a mystery there. And there we can test 3-4? Yeah, it's crazy. Okay, compare."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/HAM_44_20260606_133337.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:39.018586Z",
+   "transcript": "Copy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/LAW_30_20260606_125814.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:17.461189Z",
+   "transcript": "I had no idea what happened but I just put a bump and nearly lost the car."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/LAW_30_20260606_130718.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:25.881754Z",
+   "transcript": "That was close."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/LEC_16_20260606_121829.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:00.662165Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/LEC_16_20260606_121851.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:02.669833Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/LEC_16_20260606_132817.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:35.003698Z",
+   "transcript": "These brakes are horrendous. Horrible."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/LEC_16_20260606_133512.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:41.503632Z",
+   "transcript": "It's unbelievable. The car is doing something different every time I go on the f****** break. It's really f****** me up so much."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/NOR_1_20260606_133324.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:37.034556Z",
+   "transcript": "I got in my way. I did on purpose."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/OCO_31_20260606_115235.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:58.917393Z",
+   "transcript": "P20, P2, we're entering. I'm going to be in the last two laps, but we're not at the top of the pit, so I have to take E, and then we'll go back."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/OCO_31_20260606_125500.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:15.290407Z",
+   "transcript": "Do something for this steering wheel. It's better, but it's too stiff. Very too stiff. Understood."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/PER_11_20260606_123800.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:10.670038Z",
+   "transcript": "I'm catching fire from the left lead brake."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/PIA_81_20260606_130415.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:24.044547Z",
+   "transcript": "Oh I'm struggling a bit picking up the throttle through turn three just gives the clock a bit of understeer, entry stability is okay there now."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Practice_3/TeamRadio/RUS_63_20260606_131630.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:52:30.217207Z",
+   "transcript": "go away"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/ANT_12_20260606_170835.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:44.774674Z",
+   "transcript": "Yes, Kimi! Nice work, pal! Good man! Well done! Woo! Woo! My man! 43 milliseconds."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/ANT_12_20260606_171842.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:54.061394Z",
+   "transcript": "That is bagging. Kimi grande, grande! Thanks Soto, thank you so much."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/BEA_87_20260606_162655.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:26.704635Z",
+   "transcript": "Oh guys, I gave it everything on the top, I'm sorry. We need it lower, man."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/BEA_87_20260606_162934.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:31.021867Z",
+   "transcript": "So sorry guys, because we all worked so hard for that. I'm really sorry. Yeah, it works sometimes, although."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/BOR_5_20260606_161545.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:24.434055Z",
+   "transcript": "I broke the front suspension."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/GAS_10_20260606_155936.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:16.505579Z",
+   "transcript": "Yeah, there's sound. I'm feeling it. There's sound. It's pretty hot."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/HAD_6_20260606_160509.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:22.548957Z",
+   "transcript": "That's the worst"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/HAM_44_20260606_160246.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:20.627527Z",
+   "transcript": "Charles back it into me"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/LEC_16_20260606_164606.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:38.306371Z",
+   "transcript": "I'm supposed to be pushing. We need to be clear of the driver, I suppose. Oh, I don't."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/LEC_16_20260606_171116.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:46.799035Z",
+   "transcript": "That was great to be the love buddy. That's it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/LIN_41_20260606_160104.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:18.700425Z",
+   "transcript": "I've been told the size of our hotel than what we had in Petrie. We are in a better place."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/OCO_31_20260606_162719.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:28.834847Z",
+   "transcript": "P17 signs flipped us. Oh, you're serious? Yep."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/RUS_63_20260606_164136.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:36.102317Z",
+   "transcript": "If you think we need a drop flap, if you're saying something with surface imbalance, then you can't. Well we just think we need to be sliding the front spot and overheating the rears less."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/SAI_55_20260606_164933.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:40.324855Z",
+   "transcript": "Sorry, luck. Okay, take note of that query."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/VER_3_20260606_163219.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:33.432315Z",
+   "transcript": "Oh, that's the f***ing bait. It's the cuttings, the idiots."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/VER_3_20260606_170055.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:42.366373Z",
+   "transcript": "But this outfit is f***ing messed up. We cannot exit behind one."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/VER_3_20260606_171130.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:49.061684Z",
+   "transcript": "I think that's a shame. It's still good as hell. Absolutely mate, game on. Well done."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-06_Qualifying/TeamRadio/VER_3_20260606_171229.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:51.936707Z",
+   "transcript": "Well done Max, that was nailed and more than that. I think you deserve that. A bit more than that P2, but it's a mega good news for everyone. Well done. Yeah, I think that's a good thing. I think we had a massive jump, so well done."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/ALB_23_20260607_160244.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:27.830574Z",
+   "transcript": "Is there a reason for this? Because if I'm concerned what's the... what are you trying to do? I mean I'm hoping to do it but I just... Are we just risking something for nothing or...?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/ALB_23_20260607_173615.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:09.713931Z",
+   "transcript": "Alex, it was a tough afternoon to walk away with V8, it's a good result, well done to you. I know it's tough out there with all the battery issues and the car, I'll look into that, but well done. V8's really good points, we'll keep moving forward. Yeah, thanks James. Yeah, it'll be interesting to know how much it is. Hey, so how is it? Straight line speed? Yeah, well done. It's a better weekend, so thanks everyone, thanks for all the hard work."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/ANT_12_20260607_160731.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:34.844924Z",
+   "transcript": "Now if we were to stop again on the safety car we have plenty of margin. You just have to be really careful on the entry and exit. What you did last time was perfectly fine. Yeah but I don't think we need to stop. No no no it's only safer car. You can get a free stop that's all."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/ANT_12_20260607_161447.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:36.959420Z",
+   "transcript": "There's something weird with the engine off the hill. Let's have a look."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/ANT_12_20260607_161605.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:39.059703Z",
+   "transcript": "Okay Kimmy, fastest lap, we don't need them."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/ANT_12_20260607_162334.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:41.203135Z",
+   "transcript": "What do I do? I was too late. Okay. They're gonna play tomorrow."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/BEA_87_20260607_154229.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:18.496052Z",
+   "transcript": "Sorry, guys. Sorry, Ollie. We'll go again next week. Yeah."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/HAD_6_20260607_152233.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:00.688837Z",
+   "transcript": "I don't know. I don't know."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/HAD_6_20260607_152831.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:06.882657Z",
+   "transcript": "also the power is gone the power"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/HAD_6_20260607_153707.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:09.626174Z",
+   "transcript": "Yeah, no power outside of 8. Out of 8. Yeah, copy that, mate. We can see the issue. We were trying to work on the fix. You're doing a great job. Engine 3, position 11. Engine 3, position 11."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/HAD_6_20260607_154751.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:20.712352Z",
+   "transcript": "Hey, the problem is still there. Yeah, we're still looking for another fix. We are looking for another fix."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/HAD_6_20260607_171340.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:52.671291Z",
+   "transcript": "I don't have enough power. Yep, keep pushing, keep pushing. There is a lot of power. It's coming back."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/HAM_44_20260607_142445.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:48.552238Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/HAM_44_20260607_151337.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:58.996266Z",
+   "transcript": "Where is the faster? It's 5 per entry 3 and entry 4."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/HAM_44_20260607_172206.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:54.708667Z",
+   "transcript": "and delay turning 5 and 6 thank you"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/HAM_44_20260607_172801.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:57.646486Z",
+   "transcript": "Great job, guys. Sorry I couldn't get the win in the end. Thank you very much."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/LAW_30_20260607_142803.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:51.043155Z",
+   "transcript": "Well done everybody. You did a very good job. You did probably my best. Today you did not make it worth it. Thank you Liam."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/LEC_16_20260607_163159.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:46.056396Z",
+   "transcript": "Honestly, I'm not sure I'm going to take the f***ing plane. He's f***ing great!"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/LIN_41_20260607_173220.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:01.579266Z",
+   "transcript": "Congratulations everyone. Unbelievable result. Amazing work. Thank you to everyone on the track. Amazing result from the team. Congratulations. Well done mate. Thank you for your patience. Yeah, congratulations guys. Thanks Alan. It was a real team effort today. We got some luck but I'm facing execution from everyone. So thank you."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/NOR_1_20260607_150948.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:56.857623Z",
+   "transcript": "Butch is outside his crit box."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/NOR_1_20260607_155721.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:22.967306Z",
+   "transcript": "Landa, we want to do the holding strategy on Russell, we want to build up the seconds over the next couple of laps please."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/NOR_1_20260607_160057.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:25.182124Z",
+   "transcript": "Lado, we're going to box this lap and retire the car. Box the lap and retire the car."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/NOR_1_20260607_160401.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:29.795934Z",
+   "transcript": "Something's wrong. I got nothing. My battery."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/OCO_31_20260607_173835.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:14.350681Z",
+   "transcript": "Nice job. We definitely deserve this one. Yeah, good job, guys. Good job. Hats off to the strategists today. That was quite impressive. Thank you. Shout out to Hazard and Edge. Yes. Okay, Aswan. We're P9, actually, because Niko got a 10-second penalty. Copy that. Awesome. Awesome. Those are actually our third. Yes. Yes, he is, actually. Yeah, super happy. It's nice. I'm very happy for us, too. So, P1, wait a few seconds and go to P0. Thank you for the sweet talk, guys. Thank you, man."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/PIA_81_20260607_171009.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:50.709349Z",
+   "transcript": "Oscar, the FIA have said unlikely to be straight to the standard restart for the recent laps behind the safety car. They've said they'll take a very good view of people leaving the board at the same car length."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/PIA_81_20260607_173431.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:51:05.840878Z",
+   "transcript": "Good afternoon mate, that was good, good progress from a new seven star. Yep, yeah well done. Definitely did make up those three spots on pace but we stuck in over a minute or two and well done. Yeah I heard what you said, we will be obviously doing everything we can for Spain after. Just say again, good job mate, I know we did like pace but we kept it clean, we stayed out of trouble most of the day. and it's a good result of the way we work as we go."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/RUS_63_20260607_152339.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:02.991505Z",
+   "transcript": "Just make sure you've got good tyres when he does get out of the way."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/RUS_63_20260607_152610.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:04.871866Z",
+   "transcript": "George, how much space would you have in clear air? At least one second, I think."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/RUS_63_20260607_153832.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:12.250735Z",
+   "transcript": "That's a lasting advantage, they can't keep it on the track, they need to get the position up. It's just out breaking itself, so he's got no tyres."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/RUS_63_20260607_162906.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:43.800550Z",
+   "transcript": "and have i served my penalty or not i spent about 10 seconds yeah i just need to know if i'm in a five second penalty and i'm behind i'll give you the messages as the messages come through okay"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/RUS_63_20260607_165733.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:48.114683Z",
+   "transcript": "I just take Alex way more than take Alex. Can't be."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/SAI_55_20260607_154059.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:14.513502Z",
+   "transcript": "What do you think about Plant B? Repeat, what was Plant B? Now I forgot it. I think out at the stop."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/SAI_55_20260607_154129.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:16.411361Z",
+   "transcript": "It's up to you. You have already followed me."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/SAI_55_20260607_160551.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:50:31.756418Z",
+   "transcript": "Here is the point of the mistake."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/VER_3_20260607_150430.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:53.004002Z",
+   "transcript": "What's the other thing? Just bring it home please Max."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-07_Monaco_Grand_Prix/2026-06-07_Race/TeamRadio/VER_3_20260607_150926.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:54.853784Z",
+   "transcript": "Oh, nice!"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_1/TeamRadio/BEG_38_20260612_135833.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:40.198542Z",
+   "transcript": "I had a lot more power out of T7 than I expected at that."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_1/TeamRadio/BOR_5_20260612_140129.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:42.289393Z",
+   "transcript": "I'm losing the rear so much like the car is very unstable"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_1/TeamRadio/BOR_5_20260612_142721.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:46.797815Z",
+   "transcript": "Wait, what's going on? I'm sideways, everyone. I'm at zero grid. Well, review 4FP2."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_1/TeamRadio/FOR_67_20260612_133136.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:36.093824Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_1/TeamRadio/LAW_30_20260612_135237.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:38.096850Z",
+   "transcript": "Alright, what are these guys? Just, a bit of a trap. Classic."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_1/TeamRadio/VER_3_20260612_140730.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:44.534050Z",
+   "transcript": "Please do the next one. Give me something for access. Really not good. Copy that. Thank you."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_2/TeamRadio/ALB_23_20260612_173031.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:28.120163Z",
+   "transcript": "shall we just box have a bit of a regroup or yeah yeah for me i haven't not driven a car so disconnected before so sort of what's going on here"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_2/TeamRadio/ANT_12_20260612_175637.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:32.389479Z",
+   "transcript": "brake pedal feels horrible so long"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_2/TeamRadio/ANT_12_20260612_180150.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:34.344862Z",
+   "transcript": "Good job, Cassidy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_2/TeamRadio/HAM_44_20260612_170428.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:23.016238Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_2/TeamRadio/NOR_1_20260612_174620.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:30.385431Z",
+   "transcript": "I've made a mistake and not taken out any front wing. So I think this is terrible, we should box not front wing."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-12_Practice_2/TeamRadio/VER_3_20260612_171031.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:25.602385Z",
+   "transcript": "I already lost one tip to a clock, so I don't know. I think that the clock is on the same. Copy that Max, so we can see why you didn't have quite as much deployment to turn on."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Practice_3/TeamRadio/ANT_12_20260613_132300.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:16.455326Z",
+   "transcript": "Oh my god, mate. Unbelievable. It's unbelievable. I'm gonna box. Okay, copy that mate."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Practice_3/TeamRadio/ANT_12_20260613_132440.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:18.962242Z",
+   "transcript": "I have 4 cars into turn 1 in my first lap. 4 cars. Yeah, unfortunately I don't release those cars out of the garage mate. They leave when they want to leave."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Practice_3/TeamRadio/BOT_77_20260613_130527.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:11.816299Z",
+   "transcript": "I lost my brake pedal. It's gone. But the pedal is gone. I was very lucky there."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Practice_3/TeamRadio/LEC_16_20260613_125156.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:07.275228Z",
+   "transcript": "1 to 1.5 seconds"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Practice_3/TeamRadio/LIN_41_20260613_133205.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:21.211120Z",
+   "transcript": "Yeah, I think the package is fast. This is about maximizing. We didn't do that perfectly enough, but it could go faster."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Practice_3/TeamRadio/PER_11_20260613_131148.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:14.245394Z",
+   "transcript": "What happened? Was it just a mistake or something happened? Yeah, we are looking into that still, Sergio. Nothing should affect us."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Practice_3/TeamRadio/PIA_81_20260613_125706.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:09.542140Z",
+   "transcript": "It was like the front wing was broken, like I had no front surf at all. We saw the same."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Practice_3/TeamRadio/STR_18_20260613_122956.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:05.336719Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Qualifying/TeamRadio/BOT_77_20260613_162111.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:47.059740Z",
+   "transcript": "Alright, that's P20 for us. Okay. Yeah, nice one. Good at the car, buddy. Yeah, that was a good sector one. Found some good time there."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Qualifying/TeamRadio/HAD_6_20260613_160101.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:42.099083Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Qualifying/TeamRadio/HAD_6_20260613_171746.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:00.813164Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Qualifying/TeamRadio/HAM_44_20260613_171408.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:54.448573Z",
+   "transcript": "and we have P2 and I said P1 good job guys long set in turn one bit deep great job guys"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Qualifying/TeamRadio/HUL_27_20260613_164419.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:52.028038Z",
+   "transcript": "And we are through, Nico. Good job. Yep, not today. Not f***ing today."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Qualifying/TeamRadio/HUL_27_20260613_171913.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:49:03.604719Z",
+   "transcript": "Okay Niko, pick up so B9, B7, B8 with a 16.5 or just over 1 keg faster. Yup, it's OK, I'll play for tomorrow. Yeah, definitely."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Qualifying/TeamRadio/LIN_41_20260613_164253.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:49.848046Z",
+   "transcript": "I'm really, really sorry. We don't know what's happened. Yeah. It's fine. It's done now. Yes, it will happen tomorrow. It is. Thank you everyone for the work anyway."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-13_Qualifying/TeamRadio/PER_11_20260613_161915.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:44.424686Z",
+   "transcript": "But anyway I think we maximize it for tomorrow. Yeah that's the compromise."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/ANT_12_20260614_142921.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:12.124759Z",
+   "transcript": "Brakes feel quite bad already, quite long. Feels like air is in the system. Okay, copy. We'll have a look at it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/ANT_12_20260614_153235.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:29.142106Z",
+   "transcript": "Good lap times."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/ANT_12_20260614_154351.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:35.826195Z",
+   "transcript": "It's going to give me black and white flag for track limits, so no more of those please, otherwise it's a five-second penalty."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/ANT_12_20260614_154909.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:40.136019Z",
+   "transcript": "Can be revived at the track limits, let's not take any risks."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/ANT_12_20260614_155042.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:44.592715Z",
+   "transcript": "Take him in, won't be long for George. We are at risk from Norris behind, 3.9 seconds."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/ANT_12_20260614_155119.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:46.879865Z",
+   "transcript": "So let's not slow each other down racing, we need to keep that gap to nice, nice and healthy, now at 4.3."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/ANT_12_20260614_155413.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:48.959167Z",
+   "transcript": "It won't be long, can he? Got to keep it nice."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/ANT_12_20260614_161533.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:08.760289Z",
+   "transcript": "0.9, 1.3 behind. Copy that Jimmy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/ANT_12_20260614_162900.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:17.386867Z",
+   "transcript": "You've got five laps remaining so just warning the track limits everywhere turn five exit to ten exit"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/COL_43_20260614_153044.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:27.230154Z",
+   "transcript": "Okay Frank, this is an instruction, we need to switch cars into turn 1, please switch into turn 1. Switch cars? Paper, into turn 4 please, turn 4, switch the cars. It's 1, I think stick on the spot. Could be a blue sheet."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/COL_43_20260614_164437.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:37.492164Z",
+   "transcript": "Hold on, I'll go back. Hold on, I'll keep holding."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAD_6_20260614_164656.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:40.205385Z",
+   "transcript": "I apologize for that structure one night. Yeah, I mean, the whole weekend is a bit terrible, so... I think there's one task for us after bread-boring is just to stop this. Because we're going backwards now."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAM_44_20260614_142413.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:09.650146Z",
+   "transcript": "He found what you think of it if you look at his"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAM_44_20260614_154710.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:38.034896Z",
+   "transcript": "Let me know what time we need to do. 20.9. Charlie's in Ford for a different strategy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAM_44_20260614_155019.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:42.343063Z",
+   "transcript": "Am I catching now? You are catching really well. Keep pushing, keep pushing."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAM_44_20260614_155654.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:51.430962Z",
+   "transcript": "And we are planning other seven laps on this set. This is our ace. Give everything these seven laps. It's the critical moment. We have our chance."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAM_44_20260614_160131.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:55.688729Z",
+   "transcript": "Hey, you are a fraud."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAM_44_20260614_160155.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:57.487029Z",
+   "transcript": "Great job guys"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAM_44_20260614_161436.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:06.760721Z",
+   "transcript": "15 laps to go. You are doing a good job, so you can go on."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAM_44_20260614_162432.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:15.239275Z",
+   "transcript": "And be make three suggestion, I'm happy where I am stay put I said twenty two one"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAM_44_20260614_163708.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:22.231904Z",
+   "transcript": "Congratulations to you. Congratulations to you."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HAM_44_20260614_163825.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:24.900650Z",
+   "transcript": "Let's go! For the Ferrari! For the Ferrari! Guys, thank you for those great pit stops as well. I'm sorry I have to talk and I'm so proud of you. Thank you."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/HUL_27_20260614_153713.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:31.171556Z",
+   "transcript": "Oh god, the brake is... dangerous."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/LEC_16_20260614_152415.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:24.390962Z",
+   "transcript": "And Boxchild's box, we have the gap to cover Plaskett. We don't care about Plaskett, let's look over our head if we have the pace. Okay, let me know on flat, we stay out this lap then, stay out this lap."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/LEC_16_20260614_162944.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:19.415831Z",
+   "transcript": "Ah, look the faster. I'm losing the faster."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/LIN_41_20260614_164234.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:32.013323Z",
+   "transcript": "But your face was wrong. So that's it. Thank you for the work. It's a pleasure for you when we get back next week. We lost the time. Regardless, thank you for the efforts. I think it was an okay day."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/NOR_1_20260614_151530.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:14.090715Z",
+   "transcript": "Just sliding everywhere."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/NOR_1_20260614_161143.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:02.433677Z",
+   "transcript": "And that the bar race is having better pace over the whole stint than the cars ahead. I just said paint, bro. Like, I had to go with them. I dropped back and it's gone. So I can't devote, I'm afraid."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/NOR_1_20260614_161310.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:04.658548Z",
+   "transcript": "Zalando, at the end of the race, I want to be with him, but give me a head. He's got three strikes already."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/NOR_1_20260614_161650.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:13.191838Z",
+   "transcript": "And now it's quite clear that Anselli has been on track more than three times, we've reported it to the FIA, we expect he should get at least a five second penalty."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/NOR_1_20260614_164037.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:27.114818Z",
+   "transcript": "We need to catch them up! We need to catch them up!"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/RUS_63_20260614_151935.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:18.325706Z",
+   "transcript": "So Lewis in."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/RUS_63_20260614_152240.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:21.508183Z",
+   "transcript": "I was managing in that first stint. Couldn't give me the heads up, but you've exposed me to Kimi now. I don't think it's going to be long for everyone. I need an update on the climb dash, but you've ripped to a 3, do you think? No, still on plan A, Jordan. Nothing to worry about yet."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/RUS_63_20260614_154302.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:33.538581Z",
+   "transcript": "To update, Lewis will be on a three. We are still racing at Norris, so we need to keep these lap times going."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/RUS_63_20260614_155835.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:53.695093Z",
+   "transcript": "And we are forecast to be battling the newest end of race on that three stop."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/RUS_63_20260614_160340.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:59.678725Z",
+   "transcript": "Twenty-four laps remaining. That's the race up ahead of you. You've got 1.3 behind."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/RUS_63_20260614_161559.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:10.587581Z",
+   "transcript": "I need to pick up the pace here, George."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/RUS_63_20260614_164059.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:29.319828Z",
+   "transcript": "Okay, sir, me too. Tough race. Sorry for kidding me. Yeah, I agree. Tough race for the team, man."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/VER_3_20260614_151828.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:16.294536Z",
+   "transcript": "I struggle a lot with the bias. I think that probably got this straight. It's not impressive."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-14_Barcelona_Grand_Prix/2026-06-14_Race/TeamRadio/VER_3_20260614_164252.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:48:35.248094Z",
+   "transcript": "Well done Max, it was a great end to the day Max. Yeah I think so, can't wait. Yeah it's a fun race, the other ones ahead it's great. But yeah, it's alright. Well done Max, it was a maximum and that will be it for today. Well done Lisa, it's a base and a higher amount all through the race, good stuff."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/ALB_23_20260626_133905.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:48.474363Z",
+   "transcript": "Okay, happy with the turn on. Let's do a turn."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/BEG_38_20260626_143036.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:07.640542Z",
+   "transcript": "Thanks for another opportunity. It means a lot. Good job. Thank you."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/HAM_44_20260626_140026.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:56.967934Z",
+   "transcript": "That's a good trip at the moment."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/LIN_41_20260626_133129.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:42.381548Z",
+   "transcript": "Just check the guard following, I don't know why, I felt like I had a lot to bite."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/PER_11_20260626_135647.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:52.812834Z",
+   "transcript": "One of the cooling on the right-hand side is coming off, part of the bodywork. Coming, coming, box box, box box."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/PER_11_20260626_141525.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:03.501845Z",
+   "transcript": "Yeah, I lost ignition. It's everything I got."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/PER_11_20260626_142803.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:05.512140Z",
+   "transcript": "Again I lost everything. It's back on again."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/PIA_81_20260626_135212.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:50.401858Z",
+   "transcript": "The brake pedal goes very low and very consistent."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/PIA_81_20260626_140141.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:59.514164Z",
+   "transcript": "I'm struggling quite a lot with these brakes, you know, like every time I hit the pedal it's a lot of raise, so I want to travel that up. I'll be on this dude."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/RUS_63_20260626_133446.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:46.449679Z",
+   "transcript": "Okay, I've missed it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/VER_3_20260626_133348.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:44.363627Z",
+   "transcript": "There's a clutch I get at the slope."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/VER_3_20260626_135750.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:55.019539Z",
+   "transcript": "I have not really seen a crazy glue. It's quite a little hard to work with."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-26_Practice_1/TeamRadio/VER_3_20260626_140249.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:47:01.509458Z",
+   "transcript": "I don't know what to say beyond the breaking."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/ALO_14_20260627_131423.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:32.764432Z",
+   "transcript": "I cannot turn the car, so there is something wrong at the front."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/COL_43_20260627_124202.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:15.842081Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/COL_43_20260627_124228.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:17.648110Z",
+   "transcript": "The Aero P3.6 gear."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/HAD_6_20260627_132742.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:37.653799Z",
+   "transcript": "What's happening Tom1 and Tom3? I jump 3 like that's not acting like I'm breaking hard, okay? The thing just locks up completely. Understood, Isaac."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/HAM_44_20260627_133332.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:40.147363Z",
+   "transcript": "I looked up at three of them, looked at the rows, and had to check the gearbox. They said it was shifty, but I was an anti-stool."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/LIN_41_20260627_132116.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:35.078818Z",
+   "transcript": "Yeah, I'm really struggling with confidence, but he's very excited, so I'd have a lot of feeling. Copy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/NOR_1_20260627_124917.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:21.995360Z",
+   "transcript": "The mirror is completely broken, so I don't know if we have a replacement or how many spares we got, but just clean it out."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/PER_11_20260627_124557.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:19.606088Z",
+   "transcript": "Let's try to rebalance this set because the vibrations are high."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/PIA_81_20260627_125303.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:26.453931Z",
+   "transcript": "My seats on my left shoulder, because I'm stuck on my shoulder blades. Copy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/RUS_63_20260627_125915.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:30.592410Z",
+   "transcript": "Really bad straight line braking on the front axle."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/VER_3_20260627_125213.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:24.268367Z",
+   "transcript": "I need to change my earbuds and sit in the balaclava. It's something really awful."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Practice_3/TeamRadio/VER_3_20260627_125538.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:28.434689Z",
+   "transcript": "still have my stick"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/ALO_14_20260627_155846.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:48.488362Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/ALO_14_20260627_161926.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:53.066533Z",
+   "transcript": "Yeah, it was a good nap. Not what we want, but not too far, not too far, we're getting closer."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/ANT_12_20260627_170748.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:08.458309Z",
+   "transcript": "That was the love man! That was the love! Oh my god, that was the love man!"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/BEA_87_20260627_164253.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:01.919129Z",
+   "transcript": "That was all she had really guys. That was a really pretty good lap. Sorry. Yeah, no, it looked good. Well done. Skate will be tomorrow. Thanks Oli."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/GAS_10_20260627_164119.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:59.350206Z",
+   "transcript": "Well, I'd like a very good look. I mean, we're through. We are not, unfortunately. Uh-huh."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/HAM_44_20260627_165412.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:06.259119Z",
+   "transcript": "Can I go for a second lap? No, I got the EVO. Oh, he's supposed to have a bank hit fuel. Why?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/OCO_31_20260627_164417.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:03.917808Z",
+   "transcript": "I was happy with that luck to be honest."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/PIA_81_20260627_163353.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:55.223016Z",
+   "transcript": "The center line of my right front style looks like it's got some weird lines in it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/RUS_63_20260627_161240.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:50.714511Z",
+   "transcript": "Alright, just going to see what's about to be three runs, four wheel sliding."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/RUS_63_20260627_163526.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:57.105722Z",
+   "transcript": "It takes it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/RUS_63_20260627_171113.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:10.988069Z",
+   "transcript": "lifted into that corner lost a lot of time but I lifted big lift on the end of that corner I lost a good tension a bit"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-27_Qualifying/TeamRadio/RUS_63_20260627_171131.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:46:14.042932Z",
+   "transcript": "Nice. Nice job. Stay calm Mo, stay calm Mo. Let's drive. Let's drive. Enjoy. Let's drive, the boss says. Nice work, well done. That was a really good lap. Oh, beautiful. Beautiful. It was hooked up like a beauty."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/ANT_12_20260628_153534.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:24.606685Z",
+   "transcript": "what is happening we didn't break i have no confidence got a break split mate so one's hotter than the other"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/ANT_12_20260628_160408.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:35.774525Z",
+   "transcript": "Okay, give me a let's go, just maintain the focus."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/GAS_10_20260628_143137.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:00.290947Z",
+   "transcript": "The water is like 45 degrees, yeah like 50."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/HAM_44_20260628_151833.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:11.124236Z",
+   "transcript": "let's push it"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/HAM_44_20260628_152408.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:15.403714Z",
+   "transcript": "Pace, it's okay? Better now, you're faster than sharp."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/HAM_44_20260628_153219.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:20.083386Z",
+   "transcript": "And deck or another seems lower, we are thinking also about plumbing. It doesn't feel that way to me mate."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/HAM_44_20260628_153415.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:22.130575Z",
+   "transcript": "Box, Box, Box. It's all too late. We can hide."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/HAM_44_20260628_154230.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:26.922182Z",
+   "transcript": "And more than PS, more than PS. Why do I have to go to more PS? Damaged work. I already have more power."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/HAM_44_20260628_155100.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:28.991629Z",
+   "transcript": "We need to get the piazza I know your time"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/HUL_27_20260628_141647.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:58.287339Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/LEC_16_20260628_161214.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:37.679662Z",
+   "transcript": "This car is on."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/LEC_16_20260628_161444.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:39.567046Z",
+   "transcript": "Now nothing."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/NOR_1_20260628_152707.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:17.815931Z",
+   "transcript": "I know we're going to stay out, you'll get cleaner, we're going to extend. I've got no more pace, so this is it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/PER_11_20260628_150840.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:05.060701Z",
+   "transcript": "I have a little bit more than the cockpit."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/PIA_81_20260628_143201.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:03.037553Z",
+   "transcript": "Um, can we just check that the left side of my seat, I mean I guess it's coming out anyway, but it feels like it's not properly in uh, like around my left leg"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/RUS_63_20260628_151458.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:07.337947Z",
+   "transcript": "So the stamp could trigger this early, he is very close to Lewis. Every extra second we can get."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/RUS_63_20260628_152244.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:13.282187Z",
+   "transcript": "I think it's all starboard overheated, the one stopping engine possible. There you go."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/RUS_63_20260628_155900.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:33.772021Z",
+   "transcript": "No, when Kimi keeps extending, the top of the other people are extended, and the hood is in the face."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/RUS_63_20260628_163044.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:42.004750Z",
+   "transcript": "Well done guys, I'm happy. Well done. Thank you so, so good team Brazil. Well done, well done everybody."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/RUS_63_20260628_163222.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:46.800394Z",
+   "transcript": "Drink system failed, nice race for it to do so. I'm a little bit thirsty, great job. Well have a drink ready for your podium."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/VER_3_20260628_151652.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:09.137707Z",
+   "transcript": "I respect"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/VER_3_20260628_155813.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:31.572628Z",
+   "transcript": "So yeah, best you can at this stage of the race. Probably just build a bit of a tyre offset. Hope he gets in trouble towards the end. I think it's a strong call. Copy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-06-28_Austrian_Grand_Prix/2026-06-28_Race/TeamRadio/VER_3_20260628_163139.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:45:44.329704Z",
+   "transcript": "Ah, good job Max, well done. Drove the wheels off here, that's all. Thanks for all your help."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Practice_1/TeamRadio/GAS_10_20260703_130756.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:48.617541Z",
+   "transcript": "cars very predicted or like not liking this"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Practice_1/TeamRadio/HAM_44_20260703_123016.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:38.453618Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Practice_1/TeamRadio/HAM_44_20260703_124755.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:45.016965Z",
+   "transcript": "4.10 in the first sector. Where is that time? Apex speed of three is the main point to prove it in first sector."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Practice_1/TeamRadio/LAW_30_20260703_131720.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:51.950324Z",
+   "transcript": "Started lap was quite sketchy. I would say, I don't know if it's tired, or if it's something to do with my cooldown. Yeah, we will check, we will compare to the other car, we have good data there. Yeah, the first and second lap was very different, but I don't think we've done well. This second lap I quite a lot of rotate, but we've done well."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Practice_1/TeamRadio/LEC_16_20260703_132233.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:54.356189Z",
+   "transcript": "That's a very good lap. Understood, Charles. We'll try again the next. Soft certainly requires a lot to cool down, especially left-hand side."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Practice_1/TeamRadio/OCO_31_20260703_123507.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:40.472950Z",
+   "transcript": "I'm not sure the wings were closing before one and yeah, nine."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Practice_1/TeamRadio/OCO_31_20260703_123946.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:42.788925Z",
+   "transcript": "The moment there's some front end rotation on braking, so struggling a bit with that. Okay, we'll have a look."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Practice_1/TeamRadio/PER_11_20260703_133115.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:56.585027Z",
+   "transcript": "Yeah, there's quite a bit of hopping on the ground below Schmidten. It's one of the products that caught me there."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Practice_1/TeamRadio/PIA_81_20260703_130530.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:47.015573Z",
+   "transcript": "Oscar is everything okay? Yes, his eye is dead now."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Sprint_Qualifying/TeamRadio/ANT_12_20260703_163320.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:22.725921Z",
+   "transcript": "Yeah, I'm happy to go for that one. Okay, I'll do that."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Sprint_Qualifying/TeamRadio/ANT_12_20260703_171733.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:34.017159Z",
+   "transcript": "Okay, Kimi, so that's P2, mate. Just 11 milliseconds to pole. So tight, but really good effort there, mate. It's okay, we'll try again tomorrow."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Sprint_Qualifying/TeamRadio/BEA_87_20260703_164351.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:24.686303Z",
+   "transcript": "Okay, we have to be 17."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Sprint_Qualifying/TeamRadio/LAW_30_20260703_165816.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:28.871820Z",
+   "transcript": "That's gotta be good. Very good, love."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Sprint_Qualifying/TeamRadio/LEC_16_20260703_171843.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:36.623648Z",
+   "transcript": "Very cool up around my house. So, we're finished? You're finished, you thought? Hamilton P1? Yeah, I got quite a few snaps."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Sprint_Qualifying/TeamRadio/LIN_41_20260703_170227.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:31.296483Z",
+   "transcript": "Thank you, boys. Thank you very much. Thank you, Luke, for sorting it out."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-03_Sprint_Qualifying/TeamRadio/OCO_31_20260703_164536.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:26.939490Z",
+   "transcript": "And so we're both out, Oli is 17 here at 18. Yeah, okay guys, we'll give it up. We'll get down."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/BEA_87_20260704_165319.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:02.598224Z",
+   "transcript": "Your P14, that's a good result Colin, it's a good result. Yeah good job Ollie, I know that's not what you want in your home country but you got the best out of it. Thank you, we get better. Yeah good job everyone, I think we've done the right thing, which is all we can achieve at this stage."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/BOR_5_20260704_164943.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:59.521052Z",
+   "transcript": "you are currently p11 sorry it's on me they can't head for there sorry sorry team"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/HUL_27_20260704_162255.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:57.326011Z",
+   "transcript": "Did Gaby have a problem or why did they only make one? He did yeah I'm not sure exactly what it was but he got out and he got P12 as I guess you've seen."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/LAW_30_20260704_171232.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:12.460141Z",
+   "transcript": "Now we can go to that kind of balance line, no idea. Yeah, it's very up and down here. We need to have a look. What the ****? We had a small-ish battery as well. It didn't start full. Full review."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/LEC_16_20260704_171117.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:07.893030Z",
+   "transcript": "Confirmed. Peter, that was a good quality. Good lap chance. There isn't much more, I think, in this stuff. I think we're on the right path. Let's just keep working. It's all good, Dan. Thank you. Yeah, you've got it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/LEC_16_20260704_171143.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:09.746111Z",
+   "transcript": "Yeah, you've been working your ass off. And it paid off."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/OCO_31_20260704_162130.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:51.719495Z",
+   "transcript": "Yeah, I know that one's again, nicely unlucky."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/OCO_31_20260704_162140.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:54.707440Z",
+   "transcript": "Yeah. Well, you guys did a great job with the car. It was much better, so... Good job. Yeah. So shame I'm always the unlucky-ass guy. But there is. Yeah, that is getting annoying. Sorry Esteban. I'm lucky I secured those two pens with the yellow."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/PIA_81_20260704_170734.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:05.079839Z",
+   "transcript": "Yeah, that was full. Yeah, still that one Telly. Full okay? Yeah, it's a good thing my underwear is not so black today, it's not white."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/RUS_63_20260704_161231.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:47.477514Z",
+   "transcript": "Yeah, that was very weird. I've never locked it there in my whole career."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/RUS_63_20260704_161254.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:49.710792Z",
+   "transcript": "We set that before you left the garage."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Qualifying/TeamRadio/SAI_55_20260704_155655.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:45.430474Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Sprint/TeamRadio/GAS_10_20260704_122316.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:16.070722Z",
+   "transcript": "Just keep opening the diff, you've got 1.8 behind."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Sprint/TeamRadio/NOR_1_20260704_123144.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:18.393219Z",
+   "transcript": "He's got spot up. Yeah well done. Good job. Just, thank you guys. Let's get a ride for once. This."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Sprint/TeamRadio/STR_18_20260704_112233.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:14.186349Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-04_Sprint/TeamRadio/VER_3_20260704_123417.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:44:20.760101Z",
+   "transcript": "Thanks Max for the fight. Sorry for lap 1. Still have some work to do. I'm not using it. Thanks for the fight."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/ALB_23_20260705_160209.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:08.656819Z",
+   "transcript": "that's a small feedback base for you the wing delta was for load coming this way for load same as the simulator keep if you want a full dd so you can't really do it once it came in okay"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/ANT_12_20260705_160837.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:10.532185Z",
+   "transcript": "Uh, nothing broken in the car."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/ANT_12_20260705_161020.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:12.528266Z",
+   "transcript": "Okay, copy. Copy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/ANT_12_20260705_161048.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:14.689160Z",
+   "transcript": "I can try to keep going. We think it is just the wheel shield left hand side."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/ANT_12_20260705_161231.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:16.830150Z",
+   "transcript": "Okay, we're going to try to box the goal. We'll try and remove the wheel shield and go again."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/ANT_12_20260705_161440.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:19.275127Z",
+   "transcript": "I may not, there's something deeper. I have no front, the wheel is in the air. Okay, we'll box the car, so this is to retire."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/ANT_12_20260705_161533.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:21.423912Z",
+   "transcript": "Where are we? We are just in P10. We've got Colopinto behind."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/ANT_12_20260705_161752.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:23.393152Z",
+   "transcript": "I'm gonna go first mate."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/ANT_12_20260705_162224.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:25.563136Z",
+   "transcript": "Ah, f**k me. Everything is going against us, unbelievable. This mate feels like one of those days."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/ANT_12_20260705_162333.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:28.619361Z",
+   "transcript": "We do have a five-second penalty for track limits. Yeah, but that's a joke, mate. I didn't do it on purpose. Like, the car was broken. Yeah, understood. Like, I wasn't even getting time. Yeah, I know, mate. I know, mate."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/COL_43_20260705_164254.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:43.693583Z",
+   "transcript": "Yep, but we still think it will be more difficult."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/HAD_6_20260705_163932.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:37.894187Z",
+   "transcript": "That's P5 Timmy, P5 I don't know what the hell that was I mean, obviously I was on the tyre again but you don't get that much time that was just yeah big loss big loss of road bite back, I know mate, I know still stuff to work on, we'll work on it together"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/HAM_44_20260705_154016.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:00.060493Z",
+   "transcript": "And box box. Box box. And my tires are still good. My tires are still good."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/HAM_44_20260705_154456.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:02.116282Z",
+   "transcript": "We are P6, we are fighting for the podium P3."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/LIN_41_20260705_164102.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:41.566812Z",
+   "transcript": "Well done, Epon. Another amazing result. Apologies for that, Epon. It's honest. Yeah, I'm going to be honest. That annoys me. Not at you, but yeah. I'm not mad at you. It's just really frustrating. It's a good team effort. We'll keep working. It's a good day for the team, but not good enough. We need to give you all the tools, so we'll do better. Apologies."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/NOR_1_20260705_163702.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:33.922132Z",
+   "transcript": "you just do the right thing yeah i'm just trying to stay on everyone's way i mean they're just racing strong so everyone gets disqualified there's been confusing messages i'm not sure"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/RUS_63_20260705_155542.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:04.343151Z",
+   "transcript": "I've got some low-punch up the right-rear. Move me or you do!"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/RUS_63_20260705_155847.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:06.130592Z",
+   "transcript": "Oh my God."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/RUS_63_20260705_163250.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:43:31.299096Z",
+   "transcript": "well done for sticking in there but that's really fine girls off the straight line speed stuff that was a very frustrating weekend otherwise uh we got lucky with the right to do yeah george i think straight line was okay in the race"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-05_British_Grand_Prix/2026-07-05_Race/TeamRadio/VER_3_20260705_150051.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:57.951876Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-17_Practice_1/TeamRadio/ANT_12_20260717_134817.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:56.177680Z",
+   "transcript": "Sign one, then agent."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-17_Practice_1/TeamRadio/PIA_81_20260717_131900.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:52.405330Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-17_Practice_1/TeamRadio/PIA_81_20260717_131909.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:54.140288Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-17_Practice_1/TeamRadio/RUS_63_20260717_131859.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:50.609967Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-17_Practice_2/TeamRadio/GAS_10_20260717_174611.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:48.926327Z",
+   "transcript": "Yeah, we're just gonna start to get out of nowhere."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-17_Practice_2/TeamRadio/NOR_1_20260717_172831.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:44.758602Z",
+   "transcript": "Lando, we need first gears return 18 and 19 please."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-17_Practice_2/TeamRadio/RUS_63_20260717_173211.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:46.820212Z",
+   "transcript": "We are starting to go slightly up, but not 1.2 seconds, it's cold."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-17_Practice_2/TeamRadio/VER_3_20260717_171223.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:42.765942Z",
+   "transcript": "My God, this is unbelievable man. Why this? It's unacceptable, my God."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Practice_3/TeamRadio/ALB_23_20260718_132025.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:34.427373Z",
+   "transcript": "I love potter steel, like, similar to, uh, to the stone. It's a way more chucky though, I mean, it's chunky."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Practice_3/TeamRadio/HAD_6_20260718_125403.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:26.110625Z",
+   "transcript": "No power. Oh my god. I stalled. I stalled."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Practice_3/TeamRadio/HAD_6_20260718_130916.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:30.050176Z",
+   "transcript": "I mean nothing is ready, everything is too cold, everything is just..."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Practice_3/TeamRadio/HAD_6_20260718_131236.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:32.075914Z",
+   "transcript": "What happened to front zero front zero?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Practice_3/TeamRadio/HAM_44_20260718_133030.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:36.542382Z",
+   "transcript": "Okay, Lewis? Yeah, I've destroyed the car, mate. Sorry. No problem."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Practice_3/TeamRadio/LAW_30_20260718_130549.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:27.952856Z",
+   "transcript": "Copy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Practice_3/TeamRadio/LEC_16_20260718_122203.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:21.933425Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Practice_3/TeamRadio/PER_11_20260718_123513.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:24.071851Z",
+   "transcript": "It's all presentations on the engine. I can't believe you're looking into this. This feels quite great."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Practice_3/TeamRadio/SAI_55_20260718_133654.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:38.493052Z",
+   "transcript": "Darian front brake, quite sudden."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Practice_3/TeamRadio/VER_3_20260718_133708.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:40.600036Z",
+   "transcript": "My god, it's a double yellow scarred like two skulls crushes in the back of me unbelievable"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Qualifying/TeamRadio/ANT_12_20260718_171053.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:09.560754Z",
+   "transcript": "That's P1 mate. Ah, let's go man, let's go. Nice birthday present for your old man. Yeah, happy birthday Dad. Well done mate, you had a really tidy lap there."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Qualifying/TeamRadio/BOR_5_20260718_171633.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:14.875283Z",
+   "transcript": "Nice laps guys, thank you for the car. That was very good buddy. Yeah guys, now let's finish the job tomorrow. Thanks everyone for coming, bye."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Qualifying/TeamRadio/LIN_41_20260718_171709.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:17.140069Z",
+   "transcript": "Thank you, everyone. It was a really fun session and weekend so far. So thank you for your work."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Qualifying/TeamRadio/VER_3_20260718_171140.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:12.394088Z",
+   "transcript": "That was a ton and a half. Hold up. It's a couple of them."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-18_Qualifying/TeamRadio/VER_3_20260718_172101.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:20.195287Z",
+   "transcript": "Yeah, well done. That was really well executed, so thank you guys that had really starred that often. Up front it starts, but it's also nice."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/ANT_12_20260719_153716.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:14.792334Z",
+   "transcript": "Your tyres are looking good, Kimi. Better than others, so you can afford to use them."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/ANT_12_20260719_162042.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:30.502264Z",
+   "transcript": "Remember, track limits. How many do we have? Two. We have two already, so we don't want any more."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/ANT_12_20260719_162911.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:35.839764Z",
+   "transcript": "Nice work, Kimi. Well done there, mate. Let's go. Good effort, mate. Let's go. Thank you so much, guys. Yeah, well done, mate. Thank you. Yeah, it was a busy race, that one, but well done."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/ANT_12_20260719_163325.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:52.392454Z",
+   "transcript": "give me bravo bravo"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/BEA_87_20260719_163702.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:06.915454Z",
+   "transcript": "thanks everyone aside for those older they have to read all the coffee out today so it's really close to"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/BOR_5_20260719_163412.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:02.146318Z",
+   "transcript": "That's P8. P8. More than. More than. Charge off. More than. And we drive into P1. Into Turn 1. What a race you have driven, Gabi. What a race. Unbelievable. I go backwards? Yes. I go backwards? Yes. Yes. Coming to the pits. Driver slowly. Amazing. What a race. Amazing driving. Oh my god! Mega job. Mega job. Mega quality. Thank you very much. Fantastic job. Really well deserved. You did a fantastic job to put out a fight. Unbelievable fight out there. And great job for the team on the pit stop. Double stack getting you and Nico in a good time for double points. Yeah, thanks everyone. What a weekend. Amazing. I don't want to see a true team home again. Thank you. And remember. To a full switch off when you're in to part of the map. And again, what a fight you put out there today. Really well deserved, P8. Fantastic job, mate. And the team and the guys in the pit stop did a fantastic job as well. Fantastic. Great job."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HAD_6_20260719_163403.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:55.291412Z",
+   "transcript": "Good pace today as well, good pace. Yeah, nothing I can do more honestly. So that's a bit frustrating because... Yeah, I could be on this podium, so... Yeah, I've got this there, unfortunately with penalty. You know where you can stay? Good man."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HAM_44_20260719_150827.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:04.496211Z",
+   "transcript": "Car crossed over in front of me. I was right behind another car, so I had no front end."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HAM_44_20260719_152954.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:12.608048Z",
+   "transcript": "Quicker than Charles I got more pace"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HAM_44_20260719_153914.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:17.360728Z",
+   "transcript": "What lap are we on? We are on lap 18. Why the hell? I told you what strategy I wanted to do. Just put me out with everyone else now. We are on plan B."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HAM_44_20260719_154223.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:19.767799Z",
+   "transcript": "And we are opening the gap to the astray and we need to serve a five second penalty, that's why. Another one."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HAM_44_20260719_154537.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:21.800068Z",
+   "transcript": "Is he OK? Is he OK? OK, all OK."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HAM_44_20260719_155123.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:23.977715Z",
+   "transcript": "Did you put front wing in or not? We need a manager. I can't turn the car off soon."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HAM_44_20260719_163152.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:45.280987Z",
+   "transcript": "Okay."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HAM_44_20260719_163216.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:46.870449Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HAM_44_20260719_163219.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:50.429376Z",
+   "transcript": "I think that's what they're supposed to be."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HUL_27_20260719_152201.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:08.456631Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/HUL_27_20260719_152208.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:10.662058Z",
+   "transcript": "It's cool, we get the break at the end, love. We should be right on track. Hold on. Coming across."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/LEC_16_20260719_160412.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:28.276295Z",
+   "transcript": "These plows for second pair is so bad. Also fun. So bad. So hard."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/LEC_16_20260719_163006.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:38.017178Z",
+   "transcript": "I was close, but only collected with the BSC That was easy, but maybe..."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/LEC_16_20260719_163216.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:48.484636Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/LIN_41_20260719_163621.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:42:04.587427Z",
+   "transcript": "Thank you everyone. I really tried. It's a shame about the BSC for regardless. A really good weekend again, so thank you for the work."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/NOR_1_20260719_160127.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:26.126330Z",
+   "transcript": "And I know I don't want any yo-yo racing with Oscar. I'll explain why later."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/OCO_31_20260719_145336.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:00.632722Z",
+   "transcript": "So we expect a very small shower five minutes after the race start but it should last about four minutes and very light rain."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/PIA_81_20260719_152048.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:06.629214Z",
+   "transcript": "I can't believe it, no space. That could have been a faster car, you saw."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/PIA_81_20260719_162145.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:32.851788Z",
+   "transcript": "Hamilton is under investigation post-race for unsafe release. He's going to stay within five seconds. Hamilton under investigation post-race."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/SAI_55_20260719_145529.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:02.399704Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/SAI_55_20260719_163145.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:43.366806Z",
+   "transcript": "Yeah, well done Carlos. Good luck, have a really good pace. Just the best we had in that pack change this morning. Yeah, thank you."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-19_Belgian_Grand_Prix/2026-07-19_Race/TeamRadio/VER_3_20260719_163033.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:41:41.065632Z",
+   "transcript": "Well done, Max. Base is getting better, are you? Very strong, as you say, unlucky for P2. But it's close enough to the top and we have Mark coming. So thanks for bearing with us. Yeah, exactly that. It's tiny bit unlucky, but it's still a heavy podium."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/BOR_5_20260724_133845.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:31.971110Z",
+   "transcript": "I don't know. You think that the dumper is okay on the right side? I had a lot of bouncing out of 13."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/FOR_67_20260724_140146.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:41.525605Z",
+   "transcript": "The rear wing is working well."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/FOR_67_20260724_143523.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:53.828428Z",
+   "transcript": "Thanks guys for the good work. We're really sorry about the mistake on the top turret."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/GAS_10_20260724_132506.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:27.510915Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/HAM_44_20260724_135123.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:39.353018Z",
+   "transcript": "That car feels pretty bad. Is my car on there or here or both? Wrong. Wrong stiffness. It's too stiff. I understood."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/HAM_44_20260724_140939.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:45.822004Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/HAM_44_20260724_141006.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:47.422260Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/HAM_44_20260724_141008.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:49.814270Z",
+   "transcript": "Something's wrong with the upshifts and downshifts. Like downgraded upshifts and downshifts all the time."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/HIR_50_20260724_143541.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:55.615535Z",
+   "transcript": "Thanks, guys. Thanks very much."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/LAW_30_20260724_134428.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:36.783298Z",
+   "transcript": "And some really, really bad engine braking as well, over low speed, especially last sector. Just really difficult to drive the car."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/LEC_16_20260724_142207.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:51.704058Z",
+   "transcript": "Copy box"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/VER_3_20260724_133616.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:29.666106Z",
+   "transcript": "I was actually really dangerous I could even slap on the brakes"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/VER_3_20260724_134100.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:34.499153Z",
+   "transcript": "Tons of ceramics and the car is jumping like crazy. I'm pretty bad at jumping on the front axle. I'd like to be the bad one."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/VER_3_20260724_140344.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:44.106236Z",
+   "transcript": "How was shifts? Same, it's not good. Was right. Same, not good. And lag? A little bit better in the last corner now because of the gear."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_1/TeamRadio/VES_72_20260724_143701.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:58.280595Z",
+   "transcript": "Thank you very much, guys, mechanics and engineers, everyone and Toto. Thank you very much once again. This was a very fun day. We appreciate it. Thank you, Brent. Yeah, it was a good day."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_2/TeamRadio/ANT_12_20260724_170957.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:19.021755Z",
+   "transcript": "My god, I almost found quite some braking. What is going on? Yeah, copy. I think we should both drop a bit of aero balance. Let us know what you think. No, but I keep blocking the rear."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_2/TeamRadio/ANT_12_20260724_173756.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:23.673576Z",
+   "transcript": "Yeah, but I keep locking the rear, man. It's too much."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_2/TeamRadio/GAS_10_20260724_170511.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:14.323517Z",
+   "transcript": "Something feels wrong on the car, it's extremely bad. Okay, worse than P1, question? Yes, I have a leak and it just feels broken, in turn 12 something in the front is wrong."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_2/TeamRadio/HAD_6_20260724_172657.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:21.446084Z",
+   "transcript": "I'm swimming down as hard as I can and I can't, just can't hit the apex. I have to handbrake the corner."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_2/TeamRadio/LIN_41_20260724_175028.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:25.787910Z",
+   "transcript": "Yeah, I mean I thought it was different. It's been on the grass like this."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_2/TeamRadio/PER_11_20260724_165532.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:11.650280Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-24_Practice_2/TeamRadio/RUS_63_20260724_170745.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:16.404803Z",
+   "transcript": "That was dreadful, just like the car. It's so out of balance."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Practice_3/TeamRadio/BOT_77_20260725_124254.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:59.729092Z",
+   "transcript": "The rear wrench overall was a bit all over the place in that mount."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Practice_3/TeamRadio/BOT_77_20260725_124737.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:01.831854Z",
+   "transcript": "Do you have any vibrations? Yes, sadly this set is done. The vibration is too big."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Practice_3/TeamRadio/HAD_6_20260725_130333.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:06.036732Z",
+   "transcript": "Ouch, I'll stop on the floor."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Practice_3/TeamRadio/HAD_6_20260725_132131.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:07.721975Z",
+   "transcript": "Untrivable."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Practice_3/TeamRadio/PER_11_20260725_125126.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:04.021467Z",
+   "transcript": "I lost the engine. I've had a massive break. It looks like the brakes are on fire on the back."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Practice_3/TeamRadio/RUS_63_20260725_122617.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:57.737567Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Practice_3/TeamRadio/SAI_55_20260725_133152.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:40:09.867161Z",
+   "transcript": "Check the car. I destroyed the black in front for it. Yeah, copy. We'll check it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/ALB_23_20260725_160444.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:22.867096Z",
+   "transcript": "I've just checked for damage in platform x11."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/ALB_23_20260725_161929.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:27.601602Z",
+   "transcript": "That's terrible, but why, why, why is the balance changing so much? Alex, it was a good lap considering the car is all over the place, that's on us."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/ALO_14_20260725_161846.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:25.080122Z",
+   "transcript": "Alright, good job. Maybe a bit more to come to the next set. Let's go. Yeah, let's go."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/ANT_12_20260725_163217.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:32.461367Z",
+   "transcript": "I've got no grip on him. Like, I don't know. We're doing something wrong with tires. I have zero grip."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/COL_43_20260725_155521.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:20.952304Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/GAS_10_20260725_164210.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:44.800030Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/HAD_6_20260725_163239.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:34.656865Z",
+   "transcript": "Okay, but come on. Someone's always the f***ing same."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/HAM_44_20260725_163405.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:36.620407Z",
+   "transcript": "It was a pretty tricky lap. I spent some more time in it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/HAM_44_20260725_171239.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:54.056782Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/LAW_30_20260725_164017.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:38.706944Z",
+   "transcript": "Oh man, such a bad luck. It's so hard to drive."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/LIN_41_20260725_164152.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:43.114424Z",
+   "transcript": "I mean, for me, we seem genuinely competitive, so let's throw everything at it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/NOR_1_20260725_170219.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:46.927862Z",
+   "transcript": "Yeah! Gorgeous. Go ahead boys, thank you very much."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/OCO_31_20260725_164119.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:40.886056Z",
+   "transcript": "There's a high chance I broke the floor in town. Okay, we'll have a look."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/PIA_81_20260725_171144.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:49.198383Z",
+   "transcript": "I"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/RUS_63_20260725_171310.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:55.991108Z",
+   "transcript": "So stop, stop, stop, stop, stop, stop, stop."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/SAI_55_20260725_161955.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:30.105431Z",
+   "transcript": "It was a good level, you can see the conditions, so it's all that our car had in it. Let's see what we can do overnight. Yeah, this will keep working."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-25_Qualifying/TeamRadio/VER_3_20260725_171229.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:51.423289Z",
+   "transcript": "Hey, the car is just getting broken aerodynamically, it's getting worse and worse. What a weekend!"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/ANT_12_20260726_161227.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:45.412526Z",
+   "transcript": "Again the top limit's QA, just keep them clean, turn seven foot tight again."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/ANT_12_20260726_161904.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:51.927346Z",
+   "transcript": "But can't we go until jet? We don't think we have the tyre life, so press hold boost, press hold boost."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/ANT_12_20260726_162136.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:55.886440Z",
+   "transcript": "So probably P6 potential for a P2 here Kimmy, we've got a big offset on tyres."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/ANT_12_20260726_162520.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:57.800516Z",
+   "transcript": "well i think i was ahead yeah we're just talking through"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/ANT_12_20260726_165018.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:19.186321Z",
+   "transcript": "Nice work, Kimi. P3, bud. Not a bad day. That was tough. Yeah, copy that. You earned your money today, mate. Thanks, everyone. It was a terrible day after yesterday, so thank you, everyone."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/BEA_87_20260726_145310.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:08.002074Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/COL_43_20260726_164802.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:11.560887Z",
+   "transcript": "Choking face by a sorcerer"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/HAM_44_20260726_151851.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:20.342572Z",
+   "transcript": "Max is pretty slow."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/HAM_44_20260726_155318.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:35.866494Z",
+   "transcript": "Trying to be in trouble in the districts. Now we are fighting for the position with Max, then we manage the ties."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/HAM_44_20260726_164018.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:01.690660Z",
+   "transcript": "And we got five second penalty for speeding into the pit lane. I handed out penalties like crazy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/LAW_30_20260726_164928.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:16.895632Z",
+   "transcript": "It was pretty tough. Really good job. Very good call on the strategy as well. Had me doubting it in the car but doing a really good job. Thank you. The car was so good. We wanted to keep you active, you know. We didn't want you to fall asleep. I literally said I don't want to overtake her in the race and that's what you had me do. But you see, you could do it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/LEC_16_20260726_154053.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:26.322651Z",
+   "transcript": "We are losing quite a bit of time."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/LEC_16_20260726_161356.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:47.488330Z",
+   "transcript": "Copy. Looks like overheating. We can get back into the rhythm. Should help."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/NOR_1_20260726_151629.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:15.159257Z",
+   "transcript": "How's the tires, how's the pop? It's good to hear it already. It's much faster but it's good to hear."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/NOR_1_20260726_154526.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:28.323659Z",
+   "transcript": "Okay mate, let's get back to the rhythm. What you've been trying to do, can we see it? Back to the rhythm please."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/NOR_1_20260726_154842.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:30.511591Z",
+   "transcript": "Hamilton's currently stuck behind the jar. Oh, I need to get off, come on, let's do something nice. I know, mate. Okay. The stuff is going to close in. I want boxes left."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/NOR_1_20260726_154941.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:32.182737Z",
+   "transcript": "Maybe you won't let me. I'm miles faster."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/NOR_1_20260726_155006.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:33.963439Z",
+   "transcript": "Don't pull out a 10-6, Jeff. It hurts lots."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/NOR_1_20260726_160406.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:43.596502Z",
+   "transcript": "I think that they were catching Antone 90 quickly. That has just been measured when we get there."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/NOR_1_20260726_161945.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:54.056143Z",
+   "transcript": "You're clearly the fastest car I've done through, so the snaps of four and eight, no more."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/NOR_1_20260726_163816.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:59.545868Z",
+   "transcript": "No exit cut. That's maybe what happened to Oskar's car."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/NOR_1_20260726_164359.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:04.328573Z",
+   "transcript": "What about water Beautiful Power was unbelievable today. Well done guys incredible Fine. Thank you so much for the car. Nice to finally be able to do it all for you again So it's like it's been a while Congrats by well-deserved hardware pays off. Just keep it going. Thank you very much. I Love you all"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/NOR_1_20260726_164736.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:09.881721Z",
+   "transcript": "And I only did it for him. Thanks Banzi for everything. Beautiful career and did it on a high. Thank you very much for everything."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/OCO_31_20260726_164834.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:13.921639Z",
+   "transcript": "Thank you, Laura. Yeah, positive weekend. It's a lot of good stuff. Even if the race was very difficult, not as good as we would have liked. Take the positive for you guys and we'll come back stronger after the break."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/PIA_81_20260726_145312.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:09.627456Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/PIA_81_20260726_151736.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:16.788119Z",
+   "transcript": "Right, it feels good."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/PIA_81_20260726_153950.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:24.682218Z",
+   "transcript": "It doesn't feel great."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/PIA_81_20260726_155750.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:37.595004Z",
+   "transcript": "I don't know what to do with this."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/PIA_81_20260726_155835.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:39.260062Z",
+   "transcript": "Get out of the way idiots! Oh my god."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/PIA_81_20260726_160114.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:41.723591Z",
+   "transcript": "After that sight that's cost us that, target is to get to the end on this tyre. Come on Paige, it's better you don't f**k at all for me now. I'll send you guys to the other one if otherwise, thanks."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/RUS_63_20260726_150501.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:11.489492Z",
+   "transcript": "Well, it's 2% shallow, it's a throttle pedal you backed off at high RPM."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/VER_3_20260726_151141.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:13.157453Z",
+   "transcript": "also again the dumping failed for sure"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/VER_3_20260726_151824.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:18.745402Z",
+   "transcript": "Please do something about these shifts, and don't tell me it's me shifting later. Oops."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/VER_3_20260726_152648.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:22.846502Z",
+   "transcript": "Well, that was quite special. I don't want to complain, but again, moving on the braking. I mean, it's not his action, but it's not right."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/VER_3_20260726_161437.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:49.684346Z",
+   "transcript": "This is good Max, keep at it, you might have some fun tools here."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-07-26_Hungarian_Grand_Prix/2026-07-26_Race/TeamRadio/VER_3_20260726_164505.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:39:07.575125Z",
+   "transcript": "That is an excellent drive, Max. Really, really, really spot on. I think the VSE's brought to you with a showcase finale, but nonetheless, you could be proud of that, by the way. That's a great move there, of course. Fantastic job. Yeah, I mean, how the **** is that second today? It's not very good. Great tilt. Well, it's got a lot out there, so..."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Practice_1/TeamRadio/ANT_12_20260821_125637.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:01.939414Z",
+   "transcript": "I don't know what the heck happened there. We'll have a look at that."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Practice_1/TeamRadio/BOT_77_20260821_125020.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:58.003417Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Practice_1/TeamRadio/HUL_27_20260821_123153.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:54.285874Z",
+   "transcript": "It's pretty dry already. I think it slicks."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Practice_1/TeamRadio/LAW_30_20260821_132929.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:06.055717Z",
+   "transcript": "I have no idea what they were doing, X to the 12th"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Practice_1/TeamRadio/PER_11_20260821_123342.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:56.220307Z",
+   "transcript": "Now I look to the city room. Turn a bit to the right-hand side."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Practice_1/TeamRadio/PIA_81_20260821_122624.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:52.322240Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Practice_1/TeamRadio/VER_3_20260821_125321.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:59.859525Z",
+   "transcript": "Okay, that's it."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Practice_1/TeamRadio/VER_3_20260821_131452.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:38:04.009547Z",
+   "transcript": "I'm going to close some more for a little bit so I don't have to lie."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/ANT_12_20260821_163819.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:27.074815Z",
+   "transcript": "Just lost the rear very weirdly"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/ANT_12_20260821_171745.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:45.330664Z",
+   "transcript": "Yeah, sorry about the SQ1, it compromised a little bit the session."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/BOR_5_20260821_170353.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:35.092725Z",
+   "transcript": "Let's go."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/GAS_10_20260821_171935.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:50.566678Z",
+   "transcript": "I don't know I can't find a bit for tomorrow. By the way, much better car to drive and much more to what I need. Thanks for the work and I'm feeling good. Be back after summer and have some performance. you"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/HAM_44_20260821_164429.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:29.222755Z",
+   "transcript": "Traffic! Man, I got traffic, man. Someone must help me up."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/HAM_44_20260821_171711.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:43.087803Z",
+   "transcript": "and a completely different power and precision."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/LAW_30_20260821_170022.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:31.213853Z",
+   "transcript": "I have no idea what happening, Q2."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/LEC_16_20260821_163115.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:25.141159Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/LEC_16_20260821_171633.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:39.135322Z",
+   "transcript": "That was honestly a really really good level. Probably the best of the seasons."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/LEC_16_20260821_171641.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:41.022743Z",
+   "transcript": "Okay, it's only a third place."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/LIN_41_20260821_170137.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:33.244656Z",
+   "transcript": "Ah, come on boys, well done. Thank you."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/LIN_41_20260821_171922.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:47.204290Z",
+   "transcript": "Yeah, sorry, I'm not good at that."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/RUS_63_20260821_171502.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:37.074059Z",
+   "transcript": "beautiful must be a bit light on the engagement bringer"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-21_Sprint_Qualifying/TeamRadio/SAI_55_20260821_163055.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:23.383186Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Qualifying/TeamRadio/BOR_5_20260822_162326.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:00.871575Z",
+   "transcript": "Sorry, man. What the **** am I doing there? No worries, it's okay. We have two hours to go."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Qualifying/TeamRadio/LIN_41_20260822_164149.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:02.831535Z",
+   "transcript": "We love you"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Qualifying/TeamRadio/NOR_1_20260822_165854.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:09.317311Z",
+   "transcript": "I think it's that old pole. No, let's try for my line."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Qualifying/TeamRadio/RUS_63_20260822_164839.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:07.292322Z",
+   "transcript": "Is it still looking to hit? Yeah, so we expect it to be within the last five minutes of the session."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Qualifying/TeamRadio/SAI_55_20260822_155525.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:56.577795Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Qualifying/TeamRadio/SAI_55_20260822_161954.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:58.645088Z",
+   "transcript": "P17 yeah it was okay that car was good"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Qualifying/TeamRadio/VER_3_20260822_164741.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:05.086066Z",
+   "transcript": "Yeah, hopefully we have George crying, waiting for another good release, but it's not the gun too. No, nothing, folks."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Sprint/TeamRadio/ALB_23_20260822_120032.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:16.516478Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Sprint/TeamRadio/PIA_81_20260822_115658.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:13.040559Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Sprint/TeamRadio/PIA_81_20260822_115741.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:14.776187Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Sprint/TeamRadio/RUS_63_20260822_123417.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:19.365374Z",
+   "transcript": "Good job. Nice work today. Good work. Well done, mate. That would have been a very catchy last lap if rain came about earlier. Good job. Yeah, good job. Well done, George. Take the first box for the weekend. Yeah, thanks."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Sprint/TeamRadio/VER_3_20260822_113609.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:11.297745Z",
+   "transcript": "I couldn't even hit all the heads with the wheel."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-22_Sprint/TeamRadio/VER_3_20260822_123535.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:37:21.683142Z",
+   "transcript": "I'll go too. I did this to have them at the last two laps. Would have been a bit more fun, maybe. Or not!"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/ALO_14_20260823_171354.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:27.073947Z",
+   "transcript": "Maybe that was a good news for you guys."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/ALO_14_20260823_171406.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:30.042896Z",
+   "transcript": "Well done Fernando, that was a great drive, very disciplined and a great boost for all that he does, seriously. Thank you. Yeah, absolutely. Thanks to you guys, everyone in silverstone made some, a lot to cut the drive. More to come I know, thank you."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/ALO_14_20260823_171447.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:34.220141Z",
+   "transcript": null
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/ANT_12_20260823_142409.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:37.951537Z",
+   "transcript": "First half is pretty dry, or inters, but second half is wet, quite wet."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/ANT_12_20260823_164008.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:06.390527Z",
+   "transcript": "I still recommend a wider line, exit to the 10. I can't put that down for real."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/ANT_12_20260823_171019.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:25.083559Z",
+   "transcript": "Runner mate, that's P2. Not the race you could have had, but that is not a bad result. So George managed to hang on to P3 there, so great drive from him as well. Yeah, great job, but on strategy that was too risky. I think it was a bit too risky for both of us."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/BEA_87_20260823_141940.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:31.896622Z",
+   "transcript": "I wouldn't queue to be honest guys every degree counts"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/BEA_87_20260823_142007.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:33.663899Z",
+   "transcript": "Green light, green light."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/BEA_87_20260823_142210.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:35.658149Z",
+   "transcript": "Seems too wet for slicks at the moment."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/BOR_5_20260823_171734.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:54.615950Z",
+   "transcript": "That's not something we thought. It was a shame that we had the money. It's OK. Leave me a little bit of silence, please. Thanks for trying to fix a lot of problems. Yeah, it's OK, man. Thank you. Thanks, guys, for trying their best. Make me glad today. . . . . . ."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/HAM_44_20260823_162733.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:57.326092Z",
+   "transcript": "We can adjust. The tyres are a bit better."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/HAM_44_20260823_163049.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:01.538766Z",
+   "transcript": "Great way of wasting time, guys. Good job."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/HAM_44_20260823_163802.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:04.250735Z",
+   "transcript": "Check off gear at turn 10. We are thinking something different. Happy to walk to a new medium. It didn't look great on Charles. It's a bit slower. Is that not true? But you guys have got the data, so figure it out, please."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/HAM_44_20260823_164514.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:08.568361Z",
+   "transcript": "Are you using me as a guinea pig or what the? What's going on? How long you have me stay out?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/HAM_44_20260823_171415.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:32.248390Z",
+   "transcript": "We lost time earlier on and that cost us 53 and we can discuss it on the line."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/HUL_27_20260823_160940.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:52.202595Z",
+   "transcript": "Excellent work with next design."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/LEC_16_20260823_162824.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:59.536357Z",
+   "transcript": "That's a gas box. What do you mean? That's a gas box?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/NOR_1_20260823_155430.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:45.868175Z",
+   "transcript": "I know how the fires held the pace. I'm please zero mate, I've got nothing else."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/NOR_1_20260823_164826.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:10.903320Z",
+   "transcript": "I think we need to take it. I'm a bit worried now. Go check."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/NOR_1_20260823_170926.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:22.145158Z",
+   "transcript": "What about very well done Well executed well executed good strategy want me to race today. So thank you guys Another one water. Thank you everyone. Let's keep pushing. It's not easy enough Thanks for the hard work. Let's keep bringing upgrades. Let's keep breaking performance, please The fight still on let's keep going"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/PIA_81_20260823_155551.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:48.057761Z",
+   "transcript": "Let's get out of the tyre. It's okay, but it's better than the median. Copy."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/PIA_81_20260823_160002.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:50.385762Z",
+   "transcript": "The Ferraris are doing 17.5. We need to be better than that. We're aiming for plan A."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/RUS_63_20260823_153426.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:41.799391Z",
+   "transcript": "I mean this joke will be tired though again."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/RUS_63_20260823_155249.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:43.710439Z",
+   "transcript": "But see their original funny copy"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/RUS_63_20260823_165007.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:12.744823Z",
+   "transcript": "Paper, paper."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/RUS_63_20260823_165834.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:14.852894Z",
+   "transcript": "George will invert cars this lap since turn one."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/RUS_63_20260823_165856.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:16.920032Z",
+   "transcript": "Is he fighting for the win? Or is he planning to count Norris?"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/RUS_63_20260823_165945.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:19.009192Z",
+   "transcript": "Thank you. I know. Head down. Head down."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/RUS_63_20260823_171451.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:36:36.463584Z",
+   "transcript": "great great great action I didn't think that was possible"
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/STR_18_20260823_161020.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:55.343343Z",
+   "transcript": "I don't understand why you boxed me, man. We said that the Cadillacs would be a problem and we didn't. I understood, Lance. We thought we were struggling so much on the soft, we thought the hard would give us better performance. I think your pace now is going to be good. That was the choice we took at the time."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-08-23_Dutch_Grand_Prix/2026-08-23_Race/TeamRadio/VER_3_20260823_150618.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:39.944598Z",
+   "transcript": "No, that's it. Oh, sorry."
+  },
   "https://livetiming.formula1.com/static/2026/2026-09-06_Italian_Grand_Prix/2026-09-04_Practice_1/TeamRadio/ALO_14_20260904_122517.mp3": {
    "model": "medium.en",
    "transcribedAt": "2026-11-29T12:27:13.191063Z",
@@ -29,6 +2644,11 @@
    "model": "medium.en",
    "transcribedAt": "2026-11-29T12:27:17.132617Z",
    "transcript": "Still a bit over balanced, especially apex of Tran7. It's oversteer."
+  },
+  "https://livetiming.formula1.com/static/2026/2026-09-06_Italian_Grand_Prix/2026-09-04_Practice_1/TeamRadio/TSU_22_20260904_130837.mp3": {
+   "model": "medium.en",
+   "transcribedAt": "2026-11-29T12:35:29.722235Z",
+   "transcript": "What the hell is he doing, bud?"
   },
   "https://livetiming.formula1.com/static/2026/2026-09-06_Italian_Grand_Prix/2026-09-04_Practice_2/TeamRadio/ANT_12_20260904_161833.mp3": {
    "model": "medium.en",
@@ -3986,5 +6606,5 @@
    "transcript": "Yeah, tricky with tires, this one. I would say it was a more difficult tire prep with all the traffic."
   }
  },
- "updatedAt": "2026-11-29T12:27:22.997076Z"
+ "updatedAt": "2026-11-29T12:55:18.810340Z"
 }
