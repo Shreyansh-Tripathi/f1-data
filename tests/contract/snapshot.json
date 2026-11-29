@@ -10,6 +10,19 @@
   },
   "schemaVersion": 1
  },
+ "../meta/transcripts.json": {
+  "fields": {
+   "clips": "integer",
+   "generatedAt": "string",
+   "noSpeech": "integer",
+   "pending": "integer",
+   "schemaVersion": "integer",
+   "storeUpdatedAt": "null|string",
+   "transcribed": "integer",
+   "year": "integer"
+  },
+  "schemaVersion": 1
+ },
  "circuits/{circuitId}.json": {
   "fields": {
    "corners": "array",
@@ -330,6 +343,28 @@
    "year": "integer"
   },
   "schemaVersion": 3
+ },
+ "{year}/{round}/{session}/radio.json": {
+  "fields": {
+   "clips": "array",
+   "clips[]": "object",
+   "clips[].driverId": "string",
+   "clips[].lap": "integer|null",
+   "clips[].recordingUrl": "string",
+   "clips[].t": "integer",
+   "clips[].transcribed": "boolean",
+   "clips[].transcript": "null|string",
+   "clips[].utc": "string",
+   "final": "boolean",
+   "generatedAt": "string",
+   "provisional": "boolean",
+   "round": "integer",
+   "schemaVersion": "integer",
+   "session": "enum(fp1,fp2,fp3,q,race,sprint,sq)",
+   "startUtc": "string",
+   "year": "integer"
+  },
+  "schemaVersion": 1
  },
  "{year}/{round}/{session}/replay.json": {
   "fields": {

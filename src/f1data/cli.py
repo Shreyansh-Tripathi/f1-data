@@ -11,7 +11,8 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any
 
-from f1data.build import circuits, ids, replay
+from f1data import transcripts
+from f1data.build import circuits, ids, radio, replay
 from f1data.build.driver_stats import build_driver_stats
 from f1data.build.drivers import active_driver_ids, build_drivers, build_teams
 from f1data.build.finality import is_final
@@ -36,7 +37,7 @@ from f1data.calendar import should_build, should_poll
 from f1data.http import HttpClient, HttpError, OpenF1Locked
 from f1data.io import is_complete, read_json, write_model
 from f1data.manifest import write_manifest
-from f1data.models.meta import PublishLag, SessionLag
+from f1data.models.meta import PublishLag, SessionLag, TranscriptProgress
 from f1data.models.season import RoundWinner
 from f1data.sources import f1db, jolpica, multiviewer, openf1
 
@@ -58,6 +59,7 @@ class Build:
         force: bool,
         lag_file: Path,
         clock: Callable[[], datetime],
+        transcripts_dir: Path | None = None,
     ) -> None:
         self.c = client
         self.out = out
@@ -73,6 +75,8 @@ class Build:
         self.locked = False
         self.written = 0
         self._f1db: dict[str, Any] | None = None
+        self.transcripts_dir = transcripts_dir or ROOT / "transcripts"
+        self._store: dict[str, Any] | None = None
         self._f1db_error: Exception | None = None
 
     def write(self, rel: str, model: Any) -> None:
@@ -128,6 +132,8 @@ class Build:
             for code in SESSION_CODES:
                 if session_filter in (None, code) and code in w.sessions:
                     self.guarded(f"round {w.round} {code}", lambda w=w, code=code: self.build_session(w, code))
+                if session_filter in (None, code) and code in w.sessions:
+                    self.guarded(f"round {w.round} {code} radio", lambda w=w, code=code: self.build_radio(w, code))
                 if code in ("race", "sprint") and session_filter in (None, code) and code in w.sessions:
                     self.guarded(f"round {w.round} {code} replay", lambda w=w, code=code: self.build_replay(w, code))
                 if code in GRID_OF and session_filter in (None, code, GRID_OF[code]) and code in w.sessions:
@@ -135,6 +141,7 @@ class Build:
                     self.guarded(f"round {w.round} {grid} grid", lambda w=w, grid=grid: self.build_grid(w, grid))
         # Again, so a race summary published from OpenF1 in this run puts its winner on the calendar now.
         self.guarded("season", self.build_season)
+        self.guarded("transcript progress", self.write_transcript_progress)
 
     # ------------------------------------------------------------------ season-level
 
@@ -324,6 +331,71 @@ class Build:
         if grid is not None:
             self.write(f"{rel}/grid.json", grid)
 
+    def build_radio(self, w: ids.Weekend, code: str) -> None:
+        """radio.json of any session with team radio, once it has ended; transcripts come from the store on main
+        (written by the owner's Mac, which can download the audio; Actions runners get 403). Rebuilt every run: the
+        clips are cached once final and the store may have new entries."""
+        s = w.sessions[code]
+        if ids.parse_utc(s["date_end"]) > self.now:
+            return
+        final = self.final(w, code)
+        c, sk = self.c, s["session_key"]
+        clips = openf1.team_radio(c, sk, final=final)
+        if not clips:
+            return
+        built = radio.build_radio(
+            SessionMeta(
+                year=self.year,
+                round=w.round,
+                session=code,
+                provisional=code in ("race", "sprint") and not self.has_jolpica(w, code),
+                final=final,
+                generated_at=self.now,
+            ),
+            clips,
+            self.idmap(w, openf1.drivers(c, sk, final=final)),
+            openf1.laps(c, sk, final=final),
+            openf1.race_control(c, sk, final=final),
+            s["date_start"],
+            self.transcript_store(),
+        )
+        if built is not None:
+            self.write(f"{self.year}/{w.round}/{code}/radio.json", built)
+
+    def has_jolpica(self, w: ids.Weekend, code: str) -> bool:
+        rows = (
+            self.jolpica_rows(self.results, w.round, "Results")
+            if code == "race"
+            else self.jolpica_rows(self.sprint, w.round, "SprintResults")
+        )
+        return bool(rows)
+
+    def transcript_store(self) -> dict[str, Any]:
+        if self._store is None:
+            self._store = transcripts.load(transcripts.store_path(self.transcripts_dir, self.year))
+        return self._store
+
+    def write_transcript_progress(self) -> None:
+        """meta/transcripts.json (outside v1/, next to lag.json): the season's clips and how many are transcribed."""
+        total = done = silent = 0
+        for path in (self.out / str(self.year)).glob("*/*/radio.json"):
+            for clip in (read_json(path) or {}).get("clips", []):
+                total += 1
+                if clip.get("transcribed"):
+                    done += 1
+                    silent += clip.get("transcript") is None
+        store = self.transcript_store()
+        progress = TranscriptProgress(
+            generated_at=self.now,
+            year=self.year,
+            clips=total,
+            transcribed=done,
+            pending=total - done,
+            no_speech=silent,
+            store_updated_at=store["updatedAt"],
+        )
+        write_model(self.lag_file.parent / "transcripts.json", progress)
+
     def build_replay(self, w: ids.Weekend, code: str) -> None:
         """replay.json of a race or sprint once its summary is published and OpenF1 has location to the chequered
         flag. Location (~3 MB per driver) is fetched once, uncached; later runs only refresh the header and statuses
@@ -508,6 +580,7 @@ def main(argv: list[str] | None = None, *, client: HttpClient | None = None, now
     b.add_argument("--cache", type=Path, default=ROOT / ".cache")
     b.add_argument("--lag-file", type=Path, help="publish-lag record (default: <out>/../meta/lag.json)")
     b.add_argument("--ttl-minutes", type=float, default=60, help="cache lifetime of provisional responses")
+    b.add_argument("--transcripts", type=Path, default=ROOT / "transcripts", help="transcript store directory")
     b.add_argument("-v", "--verbose", action="store_true")
     sb = sub.add_parser("should-build", help="print true/false: should a scheduled run build now?")
     sb.add_argument("--year", type=int, help="season to check (default: current UTC year)")
@@ -530,7 +603,7 @@ def main(argv: list[str] | None = None, *, client: HttpClient | None = None, now
     http = client or HttpClient(args.cache, offline=args.offline, ttl_s=args.ttl_minutes * 60)
     lag_file = args.lag_file or args.out.parent / "meta" / "lag.json"
     clock = (lambda: now) if now else (lambda: datetime.now(UTC))
-    build = Build(http, args.out, args.year, now or datetime.now(UTC), args.force, lag_file, clock)
+    build = Build(http, args.out, args.year, now or datetime.now(UTC), args.force, lag_file, clock, args.transcripts)
     build.run(args.round, args.session)
     if build.failures:
         return 1

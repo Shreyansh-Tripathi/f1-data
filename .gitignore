@@ -9,3 +9,7 @@ __pycache__/
 *.zip
 .env
 *.env
+
+# Team radio audio is never committed (transcripts/ holds text only)
+*.mp3
+*.wav

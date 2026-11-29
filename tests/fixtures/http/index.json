@@ -555,6 +555,46 @@
   "file": "api_openf1_org_v1_stints_session_key_11412.json",
   "kind": "json"
  },
+ "https://api.openf1.org/v1/team_radio?session_key=11378": {
+  "file": "api_openf1_org_v1_team_radio_session_key_11378.json",
+  "kind": "json"
+ },
+ "https://api.openf1.org/v1/team_radio?session_key=11379": {
+  "file": "api_openf1_org_v1_team_radio_session_key_11379.json",
+  "kind": "json"
+ },
+ "https://api.openf1.org/v1/team_radio?session_key=11383": {
+  "file": "api_openf1_org_v1_team_radio_session_key_11383.json",
+  "kind": "json"
+ },
+ "https://api.openf1.org/v1/team_radio?session_key=11384": {
+  "file": "api_openf1_org_v1_team_radio_session_key_11384.json",
+  "kind": "json"
+ },
+ "https://api.openf1.org/v1/team_radio?session_key=11388": {
+  "file": "api_openf1_org_v1_team_radio_session_key_11388.json",
+  "kind": "json"
+ },
+ "https://api.openf1.org/v1/team_radio?session_key=11405": {
+  "file": "api_openf1_org_v1_team_radio_session_key_11405.json",
+  "kind": "json"
+ },
+ "https://api.openf1.org/v1/team_radio?session_key=11406": {
+  "file": "api_openf1_org_v1_team_radio_session_key_11406.json",
+  "kind": "json"
+ },
+ "https://api.openf1.org/v1/team_radio?session_key=11407": {
+  "file": "api_openf1_org_v1_team_radio_session_key_11407.json",
+  "kind": "json"
+ },
+ "https://api.openf1.org/v1/team_radio?session_key=11408": {
+  "file": "api_openf1_org_v1_team_radio_session_key_11408.json",
+  "kind": "json"
+ },
+ "https://api.openf1.org/v1/team_radio?session_key=11412": {
+  "file": "api_openf1_org_v1_team_radio_session_key_11412.json",
+  "kind": "json"
+ },
  "https://api.openf1.org/v1/weather?session_key=11378": {
   "file": "api_openf1_org_v1_weather_session_key_11378.json",
   "kind": "json"

@@ -82,3 +82,7 @@ def location(
     is ~3 MB per driver, so replay fetches it with `cache=False`."""
     params = {"session_key": session_key, "driver_number": driver_number, "date>": start, "date<": end}
     return client.get_json(f"{BASE}/location", params, final=final, cache=cache)
+
+
+def team_radio(client: HttpClient, session_key: int, *, final: bool = False) -> Rows:
+    return _get(client, "team_radio", final, session_key=session_key)

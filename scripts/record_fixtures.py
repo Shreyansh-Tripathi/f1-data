@@ -92,7 +92,7 @@ def main() -> None:
         for s in (s for s in sessions if s["meeting_key"] == mk):
             sk = s["session_key"]
             for fetch in (openf1.drivers, openf1.session_result, openf1.laps, openf1.stints, openf1.race_control,
-                          openf1.weather):  # fmt: skip
+                          openf1.weather, openf1.team_radio):  # fmt: skip
                 fetch(client, sk)
             if s["session_type"] == "Race":
                 for fetch in (openf1.pit, openf1.intervals, openf1.position, openf1.overtakes):

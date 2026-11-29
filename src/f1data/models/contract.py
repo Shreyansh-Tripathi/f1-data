@@ -13,7 +13,8 @@ from f1data.models.base import OutputFile
 from f1data.models.circuit import Circuit
 from f1data.models.drivers import Drivers, DriverStatsFile, Teams
 from f1data.models.manifest import Manifest
-from f1data.models.meta import PublishLag
+from f1data.models.meta import PublishLag, TranscriptProgress
+from f1data.models.radio import Radio
 from f1data.models.replay import Replay
 from f1data.models.season import Season
 from f1data.models.session import (
@@ -33,6 +34,7 @@ from f1data.models.standings import DriverStandings, TeamStandings
 OUTPUT_FILES: dict[str, type[OutputFile]] = {
     "manifest.json": Manifest,
     "../meta/lag.json": PublishLag,
+    "../meta/transcripts.json": TranscriptProgress,
     "{year}/season.json": Season,
     "{year}/standings/drivers.json": DriverStandings,
     "{year}/standings/teams.json": TeamStandings,
@@ -50,6 +52,7 @@ OUTPUT_FILES: dict[str, type[OutputFile]] = {
     "{year}/{round}/{session}/overtakes.json": Overtakes,
     "{year}/{round}/{session}/grid.json": Grid,
     "{year}/{round}/{session}/replay.json": Replay,
+    "{year}/{round}/{session}/radio.json": Radio,
 }
 
 
