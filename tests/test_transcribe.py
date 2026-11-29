@@ -166,6 +166,26 @@ def test_downloader_spaces_requests_and_retries_server_errors(tmp_path):
         d404("https://f1/gone.mp3", tmp_path / "gone.mp3")
 
 
+def test_pages_reads_are_retried_on_timeouts_and_5xx():
+    answers = iter(["timeout", 502, 200])
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        a = next(answers)
+        if a == "timeout":
+            raise httpx.ReadTimeout("slow", request=request)
+        return httpx.Response(a, json={"ok": True})
+
+    sleeps: list[float] = []
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    assert transcribe.fetch_json(client, "https://x/manifest.json", sleep=sleeps.append) == {"ok": True}
+    assert sleeps == [2, 4]
+
+    gone = httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(404)))
+    with pytest.raises(httpx.HTTPStatusError):
+        transcribe.fetch_json(gone, "https://x/missing.json", sleep=sleeps.append)
+    assert sleeps == [2, 4]  # a 404 is not retried
+
+
 def test_single_instance(tmp_path):
     lock = tmp_path / "transcribe.lock"
     with transcribe.single_instance(lock) as first:

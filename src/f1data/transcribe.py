@@ -221,6 +221,21 @@ def pending(clips: list[Clip], store: dict[str, Any], model: str, retranscribe_m
     return out
 
 
+def fetch_json(client: httpx.Client, url: str, *, sleep: Callable[[float], None] = time.sleep) -> Any:
+    """A Pages file, retried twice (2 s, then 4 s) on network errors and 5xx."""
+    for attempt in range(3):
+        try:
+            r = client.get(url)
+            if r.status_code < 500 or attempt == 2:
+                r.raise_for_status()
+                return r.json()
+        except httpx.TransportError:
+            if attempt == 2:
+                raise
+        sleep(2 ** (attempt + 1))
+    raise AssertionError("unreachable")
+
+
 _DURATION = re.compile(r"\(\d+ samples, ([\d.]+) sec\)")
 
 
@@ -346,13 +361,12 @@ def _locked(args: Any, root: Path) -> int:
     repo = StoreRepo(root, args.worktree)
     store = repo.sync(args.year)
     with httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=60, follow_redirects=True) as client:
-
-        def get_json(url: str) -> Any:
-            r = client.get(url)
-            r.raise_for_status()
-            return r.json()
-
-        clips = published_clips(get_json, args.year)
+        try:
+            clips = published_clips(lambda url: fetch_json(client, url), args.year)
+        except httpx.HTTPError as exc:
+            # Nothing written yet; the next run tries again.
+            log.error("could not read the published radio files: %s", exc)
+            return 1
         todo = pending(clips, store, model, args.retranscribe_model)
         log.info("%d clips published, %d to transcribe with %s", len(clips), len(todo), model)
         result = run(
