@@ -11,7 +11,7 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any
 
-from f1data import transcripts
+from f1data import transcribe, transcripts
 from f1data.build import circuits, ids, radio, replay
 from f1data.build.driver_stats import build_driver_stats
 from f1data.build.drivers import active_driver_ids, build_drivers, build_teams
@@ -590,12 +590,28 @@ def main(argv: list[str] | None = None, *, client: HttpClient | None = None, now
     sp.add_argument("--year", type=int, help="season to check (default: current UTC year)")
     sp.add_argument("--out", type=Path, default=ROOT / "site" / "v1")
     sp.add_argument("-v", "--verbose", action="store_true")
+    t = sub.add_parser("transcribe", help="transcribe published team radio on this Mac and push transcripts/")
+    t.add_argument("--year", type=int, help="season (default: current UTC year)")
+    t.add_argument("--budget-minutes", type=float, default=30, help="stop starting new clips after this long")
+    t.add_argument("--model", default=transcribe.DEFAULT_MODEL, choices=sorted(transcribe.MODELS))
+    t.add_argument(
+        "--retranscribe-model", action="store_true", help="also redo entries made by a different model than --model"
+    )
+    t.add_argument("--require-ac", action="store_true", help="skip quietly when on battery power (launchd job)")
+    t.add_argument("--no-push", action="store_true", help="commit in the worktree but don't push")
+    t.add_argument("--worktree", type=Path, default=transcribe.CACHE / "transcripts-worktree")
+    t.add_argument("--models-dir", type=Path, default=transcribe.CACHE / "whisper")
+    t.add_argument("-v", "--verbose", action="store_true")
     args = parser.parse_args(argv)
 
+    stamp = "%(asctime)s " if args.command == "transcribe" else ""
     logging.basicConfig(
-        level=logging.DEBUG if args.verbose else logging.INFO, format="%(levelname)s %(name)s: %(message)s"
+        level=logging.DEBUG if args.verbose else logging.INFO, format=stamp + "%(levelname)s %(name)s: %(message)s"
     )
     logging.getLogger("httpx").setLevel(logging.WARNING)
+    if args.command == "transcribe":
+        args.year = args.year or (now or datetime.now(UTC)).year
+        return transcribe.main(args, ROOT)
     if args.command == "should-build":
         return should_build_command(args, now or datetime.now(UTC))
     if args.command == "should-poll":
