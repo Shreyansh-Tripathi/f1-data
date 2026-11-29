@@ -322,6 +322,9 @@ Findings:
 - Local benchmark (M3 Pro, Metal, whisper.cpp 1.9.6, 10 Brazil clips): tiny.en 0.27 s/clip, base.en 0.35, small.en 0.71 (dropped content), medium.en 2.0 s/clip (~6× real time). Chosen: **medium.en** with `-nth 0.6 -sns` plus the post-filter. Backfill estimate: 1,323 clips × ~2 s + ~1 s download spacing ≈ 75 min, i.e. about 3 runs at the 30-min budget.
 - Hallucinations on ~1 s near-silent clips: without the guard `[BLANK_AUDIO]`, `(buzzing)`, `(clippers buzzing)`, `(machine whirring)`; with it "you", "♪♪", "So". Hence the post-filter's bracket-only and short-clip lone-word rules.
 - The radio clock equals the replay clock: Brazil race `startUtc` 17:03:21.863Z in both files.
+- Live from run 46233281542's successor (manifest 2026-11-29 11:45Z): 86 `radio.json` files, 1,321 clips (`meta/transcripts.json`).
+- First manual `f1data transcribe` (2026-11-29, 30-min budget): 797 clips (77 no speech), 0 failed, 524 left, 1,854 s, so ~2.3 s per clip including the 1 s download spacing. Pushed as `b92f910` (only `transcripts/2026.json`). One more run finishes the backfill.
+- A polling run builds from the checkout it started with, so a store pushed mid-run waited for the next run (up to 5.5 h). Fixed in `89f7279`: each later poll refreshes `transcripts/` from main first.
 
 ### 2026-11-22 — Race Replay sources and sizes
 
