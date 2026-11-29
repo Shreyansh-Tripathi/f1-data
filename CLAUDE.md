@@ -37,7 +37,9 @@ circuits/{circuitId}.json           # polyline, corners, rotation, length (OpenF
 {year}/{round}/race|sprint/grid.json  # starting grid, from the moment q/sq has results (see Data rules: Grid)
 ```
 
-Outside `v1/`, not in the manifest and not part of the app contract: `meta/lag.json` (`{sessions: {"{year}/{round}/{session}": {sessionEnd, firstPublishedAt}}}`) records publish lag.
+Outside `v1/`, not in the manifest and not part of the app contract:
+- `meta/lag.json` (`{sessions: {"{year}/{round}/{session}": {sessionEnd, firstPublishedAt}}}`) records publish lag.
+- `meta/transcripts.json` (`{year, clips, transcribed, pending, noSpeech, storeUpdatedAt}`) is the season's transcription progress, counted over the published `radio.json` files. `storeUpdatedAt` is the store's `updatedAt`, the time of its newest entry.
 
 Session codes: `fp1 fp2 fp3 sq sprint q race`. `summary.json` has a distinct shape per session type (practice, qualifying, race/sprint), discriminated by `type`; every type lists the session's `drivers` (`{id, number, code, firstName, lastName, teamId, colour}` from that session's OpenF1 drivers, so practice-only drivers missing from `drivers.json` can be named). `overtakes.json` exists for race and sprint only. Session files carry two separate flags:
 - `provisional`: the race/sprint is classified from OpenF1 only because Jolpica lacks the round yet (set on every file of that session; always false for practice and qualifying). Drives the app's "provisional" tag and all polling.
@@ -55,6 +57,7 @@ Session codes: `fp1 fp2 fp3 sq sprint q race`. `summary.json` has a distinct sha
   - Session files (`summary.json`, `laps.json`, `strategy.json`, `quali.json`, `overtakes.json`) are 2, and `race-control.json` is 3. In version 1 (2 for race-control), `provisional` meant "inside the 72 h corrections window"; it now means "race/sprint classified from OpenF1 only", and the window became the new field `final`. `race-control.json` version 2 was the `deletion.timeMs` → `lapTimeMs` rename.
   - `grid.json` (new 2026-11-22) is 1; its `provisional` means "qualifying order, no published starting grid yet".
   - `replay.json` (new 2026-11-22) is 1.
+  - `radio.json` (new 2026-11-29) is 1.
   - Everything else is 1. `season.json` round `provisional` (provisional race winner) was additive, no bump.
 
 ## Rules
@@ -109,6 +112,13 @@ Session codes: `fp1 fp2 fp3 sq sprint q race`. `summary.json` has a distinct sha
   - Plus `periods` (summary SC/VSC/red), `events` (key race-control kinds and red flags) and `startLine` (median position at lap starts), all on the same clock.
   - A replay is only attempted while its session isn't final; a final session without `replay.json` had no complete location (see Findings, round 6) and is never asked again (`--force` still tries).
   - Location (~3 MB per driver, ~65 MB a race) is fetched once with `cache=False` (never in `.cache/`). Until the file is final, later runs only refresh its header and `end.status` from the summary without refetching; `--force` refetches everything, so keep forced full rebuilds rare.
+- **Radio.** `{session}/radio.json` exists for any session with OpenF1 `team_radio` clips, once the session has ended; it is not written when there are none (the app hides its Radio tab).
+  - Clock: `t` in ms with 0 at the first `SESSION STARTED` (for a race that is lights out, the replay clock; for qualifying and practice it is the session start), else the scheduled start; `startUtc` is that instant. Pre-start clips have negative `t`.
+  - `lap` is the driver's last lap whose `date_start` is at or before the clip, null before their first lap.
+  - `recordingUrl` is F1's MP3 with its path percent-encoded (OpenF1 sends a raw "São"); audio is never re-hosted.
+  - `transcript`/`transcribed` come from the store `transcripts/{year}.json` on main (keyed by `recordingUrl`): no entry is `transcribed: false`; an entry with `transcript: null` means the guard found no usable speech.
+  - Rebuilt every run (cheap, no audio), so a new store commit reaches Pages with the next build. `provisional` follows the race/sprint's Jolpica status, `final` the session's finality.
+  - Transcription never runs in Actions (F1's CDN answers runners with 403, see Findings); the owner's Mac runs `f1data transcribe` (see Team radio transcription).
 - **Publish lag.** The first time a build writes a session's `summary.json` (provisional or not), it adds `{sessionEnd, firstPublishedAt}` to `meta/lag.json`. `sessionEnd` is the last OpenF1 `CHEQUERED` flag, else the scheduled `date_end`. `firstPublishedAt` is when the build wrote the file; the push and Pages deploy follow about 1–2 min later. Entries are never updated; sessions published before tracking started (summary already present) get no entry.
 - **404s.** Every OpenF1 404 mapped to `[]` is logged at WARNING with its URL.
 - **OpenF1 live lockout.** A 401 `Live F1 session in progress` stops the build at that point without counting as a failure: files already written are kept and published, `f1data build` exits 75, and it doesn't count as a full build (`lastFullBuildAt` unchanged). Inside the polling loop that poll is logged and skipped and the loop retries at the next interval; a single run ends as "skipped, live session" (job succeeds) and the next run retries.
@@ -123,13 +133,18 @@ src/f1data/
   sources/           # openf1.py, jolpica.py, f1db.py, multiviewer.py  (raw fetch only)
   models/            # pydantic output models = the contract; contract.py = OUTPUT_FILES registry + snapshot shape
   build/             # finality.py, ids.py, classify.py, season.py, standings.py, drivers.py, driver_stats.py,
-                     # circuits.py, session.py, grid.py, replay.py
+                     # circuits.py, session.py, grid.py, replay.py, radio.py
+  transcripts.py     # the transcript store (load/save/put), merged into radio.json by every build
+  transcribe.py      # `f1data transcribe`: local only (owner's Mac), whisper.cpp, pushes transcripts/
   calendar.py        # should_build / should_poll: pure scheduling decisions
   io.py              # validated, deterministic writes
   manifest.py
   cli.py             # `f1data build --year 2026 [--round N] [--session race] [--force] [--offline] [--ttl-minutes M]`
                      # `f1data should-build` / `f1data should-poll` (used by build.yml)
+                     # `f1data transcribe [--budget-minutes 30] [--retranscribe-model] [--require-ac] [--no-push]`
+transcripts/         # {year}.json transcript store (text only; written by the Mac job, never by Actions)
 scripts/             # record_fixtures.py (re-record tests/fixtures/http), update_contract_snapshot.py,
+                     # launchd/ (Mac transcription job: plist template, install.sh, uninstall.sh),
                      # verify_sources.py (Phase 0, still uses the GitHub API; not part of the build)
 .github/scripts/     # build-and-publish.sh: the build + publish + polling loop run by build.yml
 tests/               # unit tests on fixtures in tests/fixtures/ (recorded JSON, no network); contract/snapshot.json
@@ -173,6 +188,17 @@ uv run f1data build --year 2026
 - `.github/dependabot.yml`: weekly updates for GitHub Actions and Python. Python uses the `uv` ecosystem so `uv.lock` is updated together with `pyproject.toml`.
 - Pages must be configured to serve the `gh-pages` branch root. The data URL is `https://shreyansh-tripathi.github.io/f1-data/v1/`.
 
+## Team radio transcription (owner's Mac)
+
+The build publishes `radio.json` without transcripts; `f1data transcribe` on the owner's Mac fills `transcripts/{year}.json` on main, and the next Actions build merges it in. **Never commit audio files** (`.gitignore` has `*.mp3`, `*.wav`; `tests/test_radio.py` fails if any audio is tracked).
+
+- **Setup (once):** `brew install whisper.cpp && brew pin whisper.cpp` (1.9.6; the command refuses any other version). Model: `ggml-medium.en.bin` from huggingface.co/ggerganov/whisper.cpp in `~/.cache/f1data/whisper/`; its SHA-256 is checked against `transcribe.MODELS`. Pushing uses the repo's git credentials (`credential.helper store`).
+- **What a run does:** takes a lock (`~/.cache/f1data/transcribe.lock`; a second run exits at once); checks whisper and the model; syncs a detached worktree at `~/.cache/f1data/transcripts-worktree` to origin/main (merging any entries an interrupted run left uncommitted; the owner's checkout is never touched); reads the manifest and every `radio.json` from Pages; transcribes clips without a store entry, newest session first, until `--budget-minutes` (30). Per clip: download the MP3 to a temp dir (1 s apart, retried on 5xx), `whisper-cli -nt -t 8 -nth 0.6 -sns` (Metal), post-filter, save the entry atomically, delete the audio. A failed clip gets no entry and is retried next run. Finally it commits `transcripts/` only and pushes (on rejection: merge with the new main, retry once). It never dispatches a build (that could cancel a polling run's queued successor).
+- **Post-filter** (`transcribe.clean`; the result is `transcript: null`, still counted as transcribed): empty output, only bracketed annotations (`[BLANK_AUDIO]`, `(buzzing)`, `♪`), phantom phrases ("you", "Thank you.", "Thanks for watching", "Subtitles by…"), a phrase of 3+ words repeated 3+ times in a row, and a lone word on a clip under 1.5 s. Bracketed annotations inside real speech are stripped.
+- **Model per entry:** every entry records its `model`. `--retranscribe-model` re-transcribes entries made by a model other than `--model`.
+- **launchd job:** `scripts/launchd/install.sh` fills in the plist template (uv and repo paths) and loads it as a user agent: every 3 h (`StartInterval` 10800) while the Mac is awake, missed intervals once on wake, with `--require-ac` (on battery it logs "on battery power; skipping this run" and exits 0). Log: `~/Library/Logs/f1data-transcribe.log`. Run it now: `launchctl kickstart gui/$(id -u)/com.f1data.transcribe`. Remove: `scripts/launchd/uninstall.sh`. Nothing is installed until the owner runs install.sh.
+- **By hand:** `uv run f1data transcribe -v` (add `--no-push` to commit in the worktree only).
+
 ## Conventions
 
 - Plan before multi-file changes; keep diffs small; one concern per commit.
@@ -192,8 +218,8 @@ uv run f1data build --year 2026
 - [x] Contract additions for the app: round `shortName`/`winner`, team `shortName`, penalty `reason`, driver-stats `rounds`, title status, career poles/fastest laps, pit-stop filtering
 - [x] Phase 4 — session detail: `periods`, `statusText`/`retirementReason`, race-control `kind`/`driverIds`/`text`/`shortText`/`deletion`, qualifying `status`, session `drivers`; contract change policy + snapshot test
 - [x] Scheduling: calendar-aware builds, polling runs that chain themselves, OpenF1 live-lockout handling, F1DB via `GITHUB_TOKEN`, races from OpenF1 before Jolpica, `provisional`/`final` split, publish lag (`meta/lag.json`)
-- [ ] Phase 5 — replay builder (next, see Current work)
-- [ ] Phase 6 — radio + local whisper.cpp transcription
+- [x] Phase 5 — replay builder
+- [ ] Phase 6 — radio + local whisper.cpp transcription (pipeline, store and Mac job built 2026-11-29; app side next)
 
 ## Current work (as of 2026-11-21 07:00Z)
 
@@ -287,6 +313,15 @@ Findings:
 - F1DB `reasonRetired` is null for some retirements (round 17 sprint: all 8 DNFs; `NC` rows). Jolpica says `R` where F1DB says `NC` for Stroll (round 1) and Albon (round 7).
 - Brazil 2026 race (round 20, wet): no SC, VSC or red flag. Race control has no `SafetyCar`-category messages; only local double yellows (sectors 2, 13, 14, 15), 107 blue flags, "RISK OF RAIN FOR THE F1 RACE IS 80%", and rainfall in 7 of 160 weather samples.
 - Stroll, round 1 2026: Jolpica `R` with status `Lapped`, 43 of 58 laps (74%, below the 52 needed). Not classified (F1DB `NC`, OpenF1 `+15 LAPS`), so `classification: dnf` with no position is correct even though `statusText` says Lapped. Albon (round 7, 55/66) and Hülkenberg (round 12 sprint, 7/24) are the same case.
+
+### 2026-11-29 — Team radio and transcription
+
+- **F1's CDN blocks Actions runners.** CloudFront answered the `livetiming.formula1.com` MP3s with 403 from GitHub-hosted runners (runs 46236124042, 46236246402, 46236408870: 0 of 10 clips in one, 1 of 2 in others), while the same URLs return 200 from the owner's Mac. Transcription moved to the Mac; Actions only publishes clip metadata.
+- OpenF1 `team_radio` URLs contain a raw "São" (round 20 path); stored percent-encoded. `ubuntu-latest` (Ubuntu 26) has no ffmpeg.
+- Clip counts, 2026 (2026-11-29): 1,323 across the season. Rounds 2 (Shanghai), 3 (Suzuka) and 4 (Miami) have none; round 1 has 2; Brazil (round 20) 102, its race 30. Test meetings 1304/1305 are not rounds.
+- Local benchmark (M3 Pro, Metal, whisper.cpp 1.9.6, 10 Brazil clips): tiny.en 0.27 s/clip, base.en 0.35, small.en 0.71 (dropped content), medium.en 2.0 s/clip (~6× real time). Chosen: **medium.en** with `-nth 0.6 -sns` plus the post-filter. Backfill estimate: 1,323 clips × ~2 s + ~1 s download spacing ≈ 75 min, i.e. about 3 runs at the 30-min budget.
+- Hallucinations on ~1 s near-silent clips: without the guard `[BLANK_AUDIO]`, `(buzzing)`, `(clippers buzzing)`, `(machine whirring)`; with it "you", "♪♪", "So". Hence the post-filter's bracket-only and short-clip lone-word rules.
+- The radio clock equals the replay clock: Brazil race `startUtc` 17:03:21.863Z in both files.
 
 ### 2026-11-22 — Race Replay sources and sizes
 
