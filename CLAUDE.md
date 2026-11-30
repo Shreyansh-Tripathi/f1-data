@@ -324,6 +324,7 @@ Findings:
 - The radio clock equals the replay clock: Brazil race `startUtc` 17:03:21.863Z in both files.
 - Live from run 46233281542's successor (manifest 2026-11-29 11:45Z): 86 `radio.json` files, 1,321 clips (`meta/transcripts.json`). The earlier count of 1,323 came from OpenF1 directly and included the two pre-season test meetings (1304, 1305), which are not rounds and get no `radio.json`, as planned.
 - First manual `f1data transcribe` (2026-11-29, 30-min budget): 797 clips (77 no speech), 0 failed, 524 left, 1,854 s, so ~2.3 s per clip including the 1 s download spacing. Pushed as `b92f910` (only `transcripts/2026.json`). The second run (same day) did the remaining 524 (48 no speech) in 1,221 s, pushed as `3b3e2bf`: the 2026 store holds all 1,321 clips, 125 of them no speech (9.5%).
+- Round 22 (Qatar) race added 24 clips after the backfill (1,345 in all). Their run on 2026-11-29 first crashed on a Pages read timeout (fixed in `b64f249`: Pages reads retry), then pushed `0c93a94` after one rejected push (main had moved; merged and retried, as designed). The next poll of run 46318070007 published them: `meta/transcripts.json` at 23:18Z showed 1,345 transcribed, 0 pending, 126 no speech.
 - A polling run builds from the checkout it started with, so a store pushed mid-run waited for the next run (up to 5.5 h). Fixed in `89f7279`: each later poll refreshes `transcripts/` from main first.
 
 ### 2026-11-22 — Race Replay sources and sizes
