@@ -34,6 +34,9 @@ def test_driver_standings_keep_inactive_with_flag(season_data, shared_client):
     assert (leader.driver_id, leader.title_status, leader.clinched_at_round) == ("antonelli", "champion", 19)
     assert {e.title_status for e in r20.entries[1:]} == {"out"}
     assert all(e.title_status is None and e.clinched_at_round is None for e in s.rounds[0].entries)
+    # After round 20: 3 races (no sprints) left at 25 points; null on earlier rounds.
+    assert r20.max_remaining_points == 75
+    assert all(r.max_remaining_points is None for r in s.rounds[:-1])
 
 
 def test_team_standings(season_data, shared_client):
@@ -44,6 +47,7 @@ def test_team_standings(season_data, shared_client):
     assert s.rounds[0].entries[0].position == 1
     mercedes = s.rounds[0].entries[0]
     assert (mercedes.team_id, mercedes.title_status, mercedes.clinched_at_round) == ("mercedes", "champion", 20)
+    assert s.rounds[0].max_remaining_points == 3 * (25 + 18)
 
 
 @pytest.fixture(scope="module")

@@ -27,8 +27,8 @@ Never send auth tokens. **Only exception:** the workflow's built-in `GITHUB_TOKE
 ```
 manifest.json                       # {files: {path: {hash, updatedAt}}, lastFullBuildAt, schemaVersion, generatedAt}
 {year}/season.json                  # rounds (name, shortName, winner, provisional), sessions (type, utc start), circuit ids, status
-{year}/standings/drivers.json       # WDC after each round; entries carry `active`, `titleStatus`, `clinchedAtRound`
-{year}/standings/teams.json         # WCC after each round; entries carry `titleStatus`, `clinchedAtRound`
+{year}/standings/drivers.json       # WDC after each round; entries carry `active`, `titleStatus`, `clinchedAtRound`; rounds `maxRemainingPoints`
+{year}/standings/teams.json         # WCC after each round; entries carry `titleStatus`, `clinchedAtRound`; rounds `maxRemainingPoints`
 {year}/drivers.json                 # number, code, name, nationality, team, colour, headshot
 {year}/driver-stats.json            # season race stats + separate sprint stats + career totals + per-round results
 {year}/teams.json                   # name, shortName, colour, drivers
@@ -102,6 +102,7 @@ Session codes: `fp1 fp2 fp3 sq sprint q race`. `summary.json` has a distinct sha
   - `champion`: the leader's margin over every rival is strictly greater than max remaining, or the final round is done (then the leader by Jolpica order, even on a points tie). Everyone else is `out`.
   - Otherwise `contender` when points + max remaining ≥ the leader's points, else `out`. Every entrant counts as a rival, including inactive drivers.
   - `clinchedAtRound` is on the champion's entry: the first round after which this test was decisive.
+  - `maxRemainingPoints` (round level, added 2026-12-01, additive) is that max remaining after the latest round, for one driver or one constructor; null on earlier rounds and when unbounded; 0 after the final round.
 - **Driver identity.** `drivers.json` takes code, nationality and date of birth from Jolpica, falling back to F1DB per field. Number, colour and headshot come from OpenF1 (latest race session); drivers without OpenF1 data keep Jolpica's race number and have null colour/headshot.
 - **Circuits.** Coordinates stay in the OpenF1 location frame as integers; `rotation` is passed through and applied in the app.
 - **Grid.** `race/grid.json` and `sprint/grid.json` are built once the q/sq session has ended and its `quali.json` exists (a separate step after the q/sq build, skipped once `grid.json` is final). Order, first available: Jolpica race/sprint `grid` (`basis: official`; grid 0 = pit lane, after every slot in qualifying order), OpenF1 `starting_grid` rows for the q/sq `session_key` (`startingGrid`; already post-penalty), else our qualifying order (`qualifying`, `provisional: true`). Notes explain a driver starting behind their qualifying position: `gridPenalty` (with `places`) and `pitLane` only from a confirmed source (F1DB `startingGridPositions` / `sprintStartingGridPositions`, Jolpica grid 0 unless the driver did not start), `dsq` from the qualifying status, otherwise `moved`. Drivers moved up by others' penalties get no note. `final` follows the race's finality.

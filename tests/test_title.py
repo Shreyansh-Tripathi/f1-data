@@ -76,3 +76,14 @@ def test_title_context_from_2026(season_data):
     assert ctx.remaining[23] == (0, 0)
     assert sum(1 for r in season_data["schedule"] if "Sprint" in r) == 6
     assert ctx.remaining[1][1] == 6 - ("Sprint" in season_data["schedule"][0])
+
+
+def test_max_remaining_points_latest_round_only_and_unbounded_as_null():
+    from f1data.build.standings import TitleContext, _max_remaining_points
+
+    ctx = TitleContext(remaining={21: (2, 1), 22: (1, 0), 23: (0, 0)}, final_round=23, drivers=DRIVERS, teams=TEAMS)
+    assert _max_remaining_points(22, 22, ctx, DRIVERS) == 25
+    assert _max_remaining_points(21, 22, ctx, DRIVERS) is None  # not the latest round
+    assert _max_remaining_points(21, 21, ctx, DRIVERS) == 2 * 25 + 8
+    assert _max_remaining_points(21, 21, ctx, EventPoints(race=25, sprint=None)) is None  # sprint value unknown
+    assert _max_remaining_points(23, 23, ctx, TEAMS) == 0  # season over

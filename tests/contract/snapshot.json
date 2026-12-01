@@ -166,6 +166,7 @@
    "rounds[].entries[].teamIds[]": "string",
    "rounds[].entries[].titleStatus": "enum(champion,contender,out)|null",
    "rounds[].entries[].wins": "integer",
+   "rounds[].maxRemainingPoints": "null|number",
    "rounds[].round": "integer",
    "schemaVersion": "integer",
    "year": "integer"
@@ -185,6 +186,7 @@
    "rounds[].entries[].teamId": "string",
    "rounds[].entries[].titleStatus": "enum(champion,contender,out)|null",
    "rounds[].entries[].wins": "integer",
+   "rounds[].maxRemainingPoints": "null|number",
    "rounds[].round": "integer",
    "schemaVersion": "integer",
    "year": "integer"

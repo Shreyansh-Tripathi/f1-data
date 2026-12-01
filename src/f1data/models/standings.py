@@ -30,11 +30,15 @@ class TeamStanding(Model):
 class DriverStandingsRound(Model):
     round: int
     entries: list[DriverStanding]
+    # Most points one driver can still score after this round; latest round only, null when it can't be bounded
+    # (a sprint remains and none has run). 0 once the final round is done.
+    max_remaining_points: float | None
 
 
 class TeamStandingsRound(Model):
     round: int
     entries: list[TeamStanding]
+    max_remaining_points: float | None  # as DriverStandingsRound, for one constructor (P1 + P2 per event)
 
 
 class DriverStandings(OutputFile):

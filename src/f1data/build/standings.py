@@ -120,6 +120,15 @@ def _title_fields(
     }
 
 
+def _max_remaining_points(rnd: int, latest: int, ctx: TitleContext, points: EventPoints) -> float | None:
+    """`max_remaining` after the latest round (what the title status was judged on); None elsewhere or unbounded."""
+    if rnd != latest:
+        return None
+    races, sprints = ctx.remaining.get(rnd, (0, 0))
+    value = max_remaining(races, sprints, points)
+    return None if math.isinf(value) else value
+
+
 def _tables(per_round: dict[int, list[dict[str, Any]]], id_of: Any) -> dict[int, list[tuple[str, float]]]:
     return {
         rnd: [
@@ -161,6 +170,7 @@ def build_driver_standings(
                     )
                     for row in rows
                 ],
+                max_remaining_points=_max_remaining_points(rnd, latest, ctx, ctx.drivers),
             )
         )
     return DriverStandings(generated_at=generated_at, year=year, rounds=rounds)
@@ -188,6 +198,7 @@ def build_team_standings(
                     )
                     for row in rows
                 ],
+                max_remaining_points=_max_remaining_points(rnd, latest, ctx, ctx.teams),
             )
         )
     return TeamStandings(generated_at=generated_at, year=year, rounds=rounds)
